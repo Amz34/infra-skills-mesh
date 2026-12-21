@@ -329,13 +329,52 @@ def cmd_telemetry(args):
     recs = [json.loads(l) for l in lines if l.strip()]
     misses = [r for r in recs if not r.get("trigger")]
     avg_ms = sum(r.get("latency_ms", 0) for r in recs) / max(1, len(recs))
-    print(json.dumps({
+    out = {
         "total_calls": len(recs),
         "misses": len(misses),
         "hit_rate_pct": round((1 - len(misses) / max(1, len(recs))) * 100, 1),
         "avg_latency_ms": round(avg_ms, 2),
         "log_path": str(TELEMETRY_PATH),
+    }
+    if getattr(args, "optimize", False):
+        hubs = load_registry()
+        hit_triggers = {r.get("trigger") for r in recs if r.get("trigger")}
+        zero_hit = [h["unified_trigger"] for h in hubs if h["unified_trigger"] not in hit_triggers]
+        out["missed_queries"] = [r["query"] for r in misses[-10:]]
+        out["zero_hit_hub_count"] = len(zero_hit)
+        out["zero_hit_sample"] = zero_hit[:10]
+        out["recommendation"] = (
+            "Add synonyms for missed_queries in bin/ghskill" if misses else "Routing healthy (0 misses); continue collecting telemetry."
+        )
+    print(json.dumps(out, indent=2))
+
+
+def cmd_sync(args):
+    if not LOCK_PATH.exists():
+        print("Error: skills.lock.json not found. Run 'ghskill lock' first.", file=sys.stderr)
+        sys.exit(1)
+    lock = json.loads(LOCK_PATH.read_text(encoding="utf-8"))
+    cur_reg_sha = hashlib.sha256(REGISTRY_PATH.read_bytes()).hexdigest()
+    reg_ok = cur_reg_sha == lock.get("registry_sha256")
+    drifted = []
+    for rel, expected_sha in lock.get("skills", {}).items():
+        p = BASE_DIR / rel
+        if not p.exists():
+            drifted.append({"file": rel, "issue": "missing"})
+        else:
+            actual = hashlib.sha256(p.read_bytes()).hexdigest()
+            if actual != expected_sha:
+                drifted.append({"file": rel, "issue": "sha256_mismatch"})
+    status = "SYNCED" if (reg_ok and not drifted) else "DRIFT_DETECTED"
+    print(json.dumps({
+        "status": status,
+        "registry_sha256_match": reg_ok,
+        "checked_skills": len(lock.get("skills", {})),
+        "drifted_count": len(drifted),
+        "drifted_sample": drifted[:10],
     }, indent=2))
+    if args.verify_lock and status != "SYNCED":
+        sys.exit(1)
 
 
 def cmd_fleet_audit(args):
@@ -348,6 +387,8 @@ def cmd_fleet_audit(args):
         cmd.append("--notify")
     if args.dry_run:
         cmd.append("--dry-run")
+    if getattr(args, "security", False):
+        cmd.append("--security")
     sys.exit(subprocess.call(cmd))
 
 
@@ -372,11 +413,17 @@ def main():
     p_eval.add_argument("--strict", action="store_true", help="Exit non-zero on any failure")
 
     subparsers.add_parser("lock", help="Generate deterministic skills.lock.json for multi-host sync")
-    subparsers.add_parser("telemetry", help="Show routing hit-rate and latency telemetry")
+
+    p_sync = subparsers.add_parser("sync", help="Verify local mesh matches skills.lock.json across instances")
+    p_sync.add_argument("--verify-lock", action="store_true", help="Exit non-zero on SHA-256 drift")
+
+    p_tel = subparsers.add_parser("telemetry", help="Show routing hit-rate and latency telemetry")
+    p_tel.add_argument("--optimize", action="store_true", help="Report missed queries and 0-hit hubs for consolidation")
 
     p_fleet = subparsers.add_parser("fleet-audit", help="Run 155+ GitHub repo fleet governance audit")
     p_fleet.add_argument("--notify", action="store_true", help="Send digest to n8n/Notion/@AzGem_Bot if configured")
     p_fleet.add_argument("--dry-run", action="store_true", help="Print payload without sending external notifications")
+    p_fleet.add_argument("--security", action="store_true", help="Include security & metadata hygiene breakdown")
 
     args = parser.parse_args()
     dispatch = {
@@ -386,6 +433,7 @@ def main():
         "list": cmd_list,
         "eval": cmd_eval,
         "lock": cmd_lock,
+        "sync": cmd_sync,
         "telemetry": cmd_telemetry,
         "fleet-audit": cmd_fleet_audit,
     }

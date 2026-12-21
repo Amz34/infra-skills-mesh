@@ -86,6 +86,8 @@ def analyze(repos):
             "score": score,
             "grade": grade,
             "priority": prio,
+            "has_desc": bool(desc),
+            "is_fork": is_fork,
         })
     return out
 
@@ -94,6 +96,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--notify", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--security", action="store_true")
     args = ap.parse_args()
 
     seen = {}
@@ -115,13 +118,23 @@ def main():
     json_path = OUT_DIR / "fleet_audit_latest.json"
     json_path.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
 
-    print(json.dumps({
+    payload = {
         "status": "OK",
         "total_repos": summary["total_repos"],
         "priorities": summary["priorities"],
         "grades": summary["grades"],
         "report_path": str(json_path),
-    }, indent=2))
+    }
+    if args.security:
+        payload["security_hygiene"] = {
+            "public_repos": sum(1 for x in results if x["vis"] == "PUBLIC"),
+            "private_repos": sum(1 for x in results if x["vis"] == "PRIVATE"),
+            "missing_description": sum(1 for x in results if not x["has_desc"]),
+            "public_missing_description": sum(1 for x in results if x["vis"] == "PUBLIC" and not x["has_desc"]),
+            "forks_total": sum(1 for x in results if x["is_fork"]),
+            "zero_kb_repos": sum(1 for x in results if x["disk_kb"] == 0),
+        }
+    print(json.dumps(payload, indent=2))
 
     if args.notify and not args.dry_run:
         webhook = os.environ.get("N8N_FLEET_WEBHOOK_URL", "").strip()

@@ -1,0 +1,63 @@
+{
+  "name": "ghskill Weekly 155-Repo Fleet Governance -> Notion & @AzGem_Bot",
+  "nodes": [
+    {
+      "id": "webhook-in",
+      "name": "Fleet Audit Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 300],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "ghskill-fleet-audit",
+        "responseMode": "onReceived"
+      }
+    },
+    {
+      "id": "format-digest",
+      "name": "Format Governance Digest",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [480, 300],
+      "parameters": {
+        "jsCode": "const d = $input.first().json.body || $input.first().json;\nconst p = d.priorities || {};\nconst text = `🛡️ Weekly GitHub Fleet Audit (${d.total_repos} repos)\\n• P1 Delete: ${p.P1_DELETE || 0}\\n• P2 Archive: ${p.P2_ARCHIVE || 0}\\n• P3 Review: ${p.P3_REVIEW || 0}\\n• P4 Keep: ${p.P4_KEEP || 0}\\nAudited: ${d.audited_at}`;\nreturn [{ json: { text, summary: d } }];"
+      }
+    },
+    {
+      "id": "telegram-digest",
+      "name": "Notify @AzGem_Bot",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [740, 220],
+      "parameters": {
+        "chatId": "={{ $env.TELEGRAM_ADMIN_CHAT_ID }}",
+        "text": "={{ $json.text }}"
+      }
+    },
+    {
+      "id": "notion-log",
+      "name": "Log to Notion Portfolio DB",
+      "type": "n8n-nodes-base.notion",
+      "typeVersion": 2.2,
+      "position": [740, 380],
+      "parameters": {
+        "resource": "databasePage",
+        "operation": "create",
+        "databaseId": "={{ $env.NOTION_FLEET_DB_ID }}",
+        "title": "={{ 'Fleet Audit ' + ($json.summary.audited_at || '').slice(0,10) }}"
+      }
+    }
+  ],
+  "connections": {
+    "Fleet Audit Webhook": {
+      "main": [[{ "node": "Format Governance Digest", "type": "main", "index": 0 }]]
+    },
+    "Format Governance Digest": {
+      "main": [[
+        { "node": "Notify @AzGem_Bot", "type": "main", "index": 0 },
+        { "node": "Log to Notion Portfolio DB", "type": "main", "index": 0 }
+      ]]
+    }
+  },
+  "settings": { "executionOrder": "v1" }
+}

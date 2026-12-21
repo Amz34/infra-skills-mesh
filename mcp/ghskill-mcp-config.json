@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ghskill-mesh": {
+      "command": "/home/ubuntu/projects/infra-skills-mesh/bin/ghskill_mcp.py",
+      "args": [],
+      "description": "Federated Enterprise ghskill MCP server for aamir1nesma, amer231105, and ameergpt0 instances"
+    }
+  }
+}
