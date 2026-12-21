@@ -445,8 +445,8 @@
       {
         "name": "free-flux-image-api",
         "category": "DEVOPS",
-        "usecase": "Use when any task needs images/photos \u2014 fire fluxgen firs.",
-        "desc": "Use when any task needs images/photos \u2014 fire fluxgen firs"
+        "usecase": "Use when any task needs images/photos — fire fluxgen firs.",
+        "desc": "Use when any task needs images/photos — fire fluxgen firs"
       },
       {
         "name": "free-knowledge-library",
@@ -859,8 +859,8 @@
       {
         "name": "model-tier-selection",
         "category": "DEVOPS",
-        "usecase": "Use when selecting model/tier for a task \u2014 cost gate firs.",
-        "desc": "Use when selecting model/tier for a task \u2014 cost gate firs"
+        "usecase": "Use when selecting model/tier for a task — cost gate firs.",
+        "desc": "Use when selecting model/tier for a task — cost gate firs"
       },
       {
         "name": "model-eval-ops",
@@ -888,8 +888,8 @@
       {
         "name": "n8n-headless-ops",
         "category": "DEVOPS",
-        "usecase": "Use when running n8n headless \u2014 CLI imports, webhooks, au.",
-        "desc": "Use when running n8n headless \u2014 CLI imports, webhooks, au"
+        "usecase": "Use when running n8n headless — CLI imports, webhooks, au.",
+        "desc": "Use when running n8n headless — CLI imports, webhooks, au"
       },
       {
         "name": "n8n-workflow-ops",
@@ -4217,8 +4217,8 @@
       {
         "name": "content-integrity-guardrail",
         "category": "GTM",
-        "usecase": "Use when shipping content claims \u2014 enforce proof tags.",
-        "desc": "Use when shipping content claims \u2014 enforce proof tags."
+        "usecase": "Use when shipping content claims — enforce proof tags.",
+        "desc": "Use when shipping content claims — enforce proof tags."
       }
     ],
     "prompt": "Activate /content for content-integrity-guardrail (covers 1 subskills)",
@@ -4424,8 +4424,8 @@
       {
         "name": "monetization-offer-gating",
         "category": "GTM",
-        "usecase": "Use when pricing/selling a capability \u2014 gate each offer.",
-        "desc": "Use when pricing/selling a capability \u2014 gate each offer."
+        "usecase": "Use when pricing/selling a capability — gate each offer.",
+        "desc": "Use when pricing/selling a capability — gate each offer."
       }
     ],
     "prompt": "Activate /monetization for ai-monetization-playbook (covers 2 subskills)",
@@ -5425,11 +5425,11 @@
       {
         "name": "aima-haramain-studio",
         "category": "VAULT-TIER2",
-        "usecase": "Production skill for AIMA International Haramain hospitality videos (60s-180s in EN/UR/AR), HD posters, and weekly 5-page PDF brochures using verified Makkah hotel room/facility data, Flux HD, AI video motion, natural TTS + birdsong, and\u2026",
-        "desc": "Production skill for AIMA International Haramain hospitality videos (60s-180s in EN/UR/AR), HD posters, and weekly 5-page PDF brochures using verified Makkah hotel room/facility data, Flux HD, AI video motion, natural TTS + birdsong, and\u2026"
+        "usecase": "Production skill for AIMA International Haramain hospitality videos (60s-180s in EN/UR/AR), HD posters, and weekly 5-page PDF brochures using verified Makkah hotel room/facility data, Flux HD, AI video motion, natural TTS + birdsong, and…",
+        "desc": "Production skill for AIMA International Haramain hospitality videos (60s-180s in EN/UR/AR), HD posters, and weekly 5-page PDF brochures using verified Makkah hotel room/facility data, Flux HD, AI video motion, natural TTS + birdsong, and…"
       }
     ],
-    "prompt": "Apply /aima-haramain-studio: Production skill for AIMA International Haramain hospitality videos (60s-180s in EN/UR/AR), HD posters, and weekly 5-page PDF brochures using verified Makkah hotel room/facility data, Flux HD, AI video motion, natural TTS + birdsong, and\u2026",
+    "prompt": "Apply /aima-haramain-studio: Production skill for AIMA International Haramain hospitality videos (60s-180s in EN/UR/AR), HD posters, and weekly 5-page PDF brochures using verified Makkah hotel room/facility data, Flux HD, AI video motion, natural TTS + birdsong, and…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5450,11 +5450,11 @@
       {
         "name": "algo-router",
         "category": "VAULT-TIER2",
-        "usecase": "Enterprise algorithm-first task router. Auto-triggers before reaching for an LLM on data, forecasting, classification, clustering, anomaly detection, or optimization tasks\u2014routing to the cheapest, most explainable algorithm and matching\u2026",
-        "desc": "Enterprise algorithm-first task router. Auto-triggers before reaching for an LLM on data, forecasting, classification, clustering, anomaly detection, or optimization tasks\u2014routing to the cheapest, most explainable algorithm and matching\u2026"
+        "usecase": "Enterprise algorithm-first task router. Auto-triggers before reaching for an LLM on data, forecasting, classification, clustering, anomaly detection, or optimization tasks—routing to the cheapest, most explainable algorithm and matching…",
+        "desc": "Enterprise algorithm-first task router. Auto-triggers before reaching for an LLM on data, forecasting, classification, clustering, anomaly detection, or optimization tasks—routing to the cheapest, most explainable algorithm and matching…"
       }
     ],
-    "prompt": "Apply /algo-router: Enterprise algorithm-first task router. Auto-triggers before reaching for an LLM on data, forecasting, classification, clustering, anomaly detection, or optimization tasks\u2014routing to the cheapest, most explainable algorithm and matching\u2026",
+    "prompt": "Apply /algo-router: Enterprise algorithm-first task router. Auto-triggers before reaching for an LLM on data, forecasting, classification, clustering, anomaly detection, or optimization tasks—routing to the cheapest, most explainable algorithm and matching…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5476,11 +5476,11 @@
       {
         "name": "az-ai-orchestrator",
         "category": "VAULT-TIER2",
-        "usecase": "Designs production AI agent workflows, 5-stage SCALE roadmaps, 9-line Agent Cards, and branded AZ Consultants A4 executive playbooks via zero-daemon Headless Chromium. Use when automating a recurring business process, auditing infra\u2026",
-        "desc": "Designs production AI agent workflows, 5-stage SCALE roadmaps, 9-line Agent Cards, and branded AZ Consultants A4 executive playbooks via zero-daemon Headless Chromium. Use when automating a recurring business process, auditing infra\u2026"
+        "usecase": "Designs production AI agent workflows, 5-stage SCALE roadmaps, 9-line Agent Cards, and branded AZ Consultants A4 executive playbooks via zero-daemon Headless Chromium. Use when automating a recurring business process, auditing infra…",
+        "desc": "Designs production AI agent workflows, 5-stage SCALE roadmaps, 9-line Agent Cards, and branded AZ Consultants A4 executive playbooks via zero-daemon Headless Chromium. Use when automating a recurring business process, auditing infra…"
       }
     ],
-    "prompt": "Apply /az-ai-orchestrator: Designs production AI agent workflows, 5-stage SCALE roadmaps, 9-line Agent Cards, and branded AZ Consultants A4 executive playbooks via zero-daemon Headless Chromium. Use when automating a recurring business process, auditing infra\u2026",
+    "prompt": "Apply /az-ai-orchestrator: Designs production AI agent workflows, 5-stage SCALE roadmaps, 9-line Agent Cards, and branded AZ Consultants A4 executive playbooks via zero-daemon Headless Chromium. Use when automating a recurring business process, auditing infra…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5501,11 +5501,11 @@
       {
         "name": "blender-anything",
         "category": "VAULT-TIER2",
-        "usecase": "Rebuild a real scene in Blender from a phone video, at true scale, with the camera path, lighting and exposure matched to the footage. Works for rooms, shops, streets, facades, courtyards and single objects. Use this whenever someone has a\u2026",
-        "desc": "Rebuild a real scene in Blender from a phone video, at true scale, with the camera path, lighting and exposure matched to the footage. Works for rooms, shops, streets, facades, courtyards and single objects. Use this whenever someone has a\u2026"
+        "usecase": "Rebuild a real scene in Blender from a phone video, at true scale, with the camera path, lighting and exposure matched to the footage. Works for rooms, shops, streets, facades, courtyards and single objects. Use this whenever someone has a…",
+        "desc": "Rebuild a real scene in Blender from a phone video, at true scale, with the camera path, lighting and exposure matched to the footage. Works for rooms, shops, streets, facades, courtyards and single objects. Use this whenever someone has a…"
       }
     ],
-    "prompt": "Apply /blender-anything: Rebuild a real scene in Blender from a phone video, at true scale, with the camera path, lighting and exposure matched to the footage. Works for rooms, shops, streets, facades, courtyards and single objects. Use this whenever someone has a\u2026",
+    "prompt": "Apply /blender-anything: Rebuild a real scene in Blender from a phone video, at true scale, with the camera path, lighting and exposure matched to the footage. Works for rooms, shops, streets, facades, courtyards and single objects. Use this whenever someone has a…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5549,11 +5549,11 @@
       {
         "name": "bridge-anything",
         "category": "VAULT-TIER2",
-        "usecase": "Connect an app or agent to software that has no usable API by building a bridge (REST, MCP, CLI) next to it, using REA (Reverse Engineer Anything) to find where the data lives and how the software reads and writes it. Use when an app\u2026",
-        "desc": "Connect an app or agent to software that has no usable API by building a bridge (REST, MCP, CLI) next to it, using REA (Reverse Engineer Anything) to find where the data lives and how the software reads and writes it. Use when an app\u2026"
+        "usecase": "Connect an app or agent to software that has no usable API by building a bridge (REST, MCP, CLI) next to it, using REA (Reverse Engineer Anything) to find where the data lives and how the software reads and writes it. Use when an app…",
+        "desc": "Connect an app or agent to software that has no usable API by building a bridge (REST, MCP, CLI) next to it, using REA (Reverse Engineer Anything) to find where the data lives and how the software reads and writes it. Use when an app…"
       }
     ],
-    "prompt": "Apply /bridge-anything: Connect an app or agent to software that has no usable API by building a bridge (REST, MCP, CLI) next to it, using REA (Reverse Engineer Anything) to find where the data lives and how the software reads and writes it. Use when an app\u2026",
+    "prompt": "Apply /bridge-anything: Connect an app or agent to software that has no usable API by building a bridge (REST, MCP, CLI) next to it, using REA (Reverse Engineer Anything) to find where the data lives and how the software reads and writes it. Use when an app…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5600,11 +5600,11 @@
       {
         "name": "channel-hook-edit",
         "category": "VAULT-TIER2",
-        "usecase": "Edit a finished voiceover or raw clip into a video in my channel's style with HyperFrames. Measures reference videos, shows a storyboard I can comment on, waits for approval, builds, checks its own work and delivers a report. Use when the\u2026",
-        "desc": "Edit a finished voiceover or raw clip into a video in my channel's style with HyperFrames. Measures reference videos, shows a storyboard I can comment on, waits for approval, builds, checks its own work and delivers a report. Use when the\u2026"
+        "usecase": "Edit a finished voiceover or raw clip into a video in my channel's style with HyperFrames. Measures reference videos, shows a storyboard I can comment on, waits for approval, builds, checks its own work and delivers a report. Use when the…",
+        "desc": "Edit a finished voiceover or raw clip into a video in my channel's style with HyperFrames. Measures reference videos, shows a storyboard I can comment on, waits for approval, builds, checks its own work and delivers a report. Use when the…"
       }
     ],
-    "prompt": "Apply /channel-hook-edit: Edit a finished voiceover or raw clip into a video in my channel's style with HyperFrames. Measures reference videos, shows a storyboard I can comment on, waits for approval, builds, checks its own work and delivers a report. Use when the\u2026",
+    "prompt": "Apply /channel-hook-edit: Edit a finished voiceover or raw clip into a video in my channel's style with HyperFrames. Measures reference videos, shows a storyboard I can comment on, waits for approval, builds, checks its own work and delivers a report. Use when the…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5625,11 +5625,11 @@
       {
         "name": "cinema-studio",
         "category": "VAULT-TIER2",
-        "usecase": "Single-command enterprise free-first AI Filmmaking & Blotato-Style Multi-Platform Publishing MCP + Rust Hot-Path CLI (cinema-core). Built from genuine Higgsfield workshop .skill DNA, higgsfield-ai/skills v0.14.0, @HiggsfieldAI YouTube\u2026",
-        "desc": "Single-command enterprise free-first AI Filmmaking & Blotato-Style Multi-Platform Publishing MCP + Rust Hot-Path CLI (cinema-core). Built from genuine Higgsfield workshop .skill DNA, higgsfield-ai/skills v0.14.0, @HiggsfieldAI YouTube\u2026"
+        "usecase": "Single-command enterprise free-first AI Filmmaking & Blotato-Style Multi-Platform Publishing MCP + Rust Hot-Path CLI (cinema-core). Built from genuine Higgsfield workshop .skill DNA, higgsfield-ai/skills v0.14.0, @HiggsfieldAI YouTube…",
+        "desc": "Single-command enterprise free-first AI Filmmaking & Blotato-Style Multi-Platform Publishing MCP + Rust Hot-Path CLI (cinema-core). Built from genuine Higgsfield workshop .skill DNA, higgsfield-ai/skills v0.14.0, @HiggsfieldAI YouTube…"
       }
     ],
-    "prompt": "Apply /cinema-studio: Single-command enterprise free-first AI Filmmaking & Blotato-Style Multi-Platform Publishing MCP + Rust Hot-Path CLI (cinema-core). Built from genuine Higgsfield workshop .skill DNA, higgsfield-ai/skills v0.14.0, @HiggsfieldAI YouTube\u2026",
+    "prompt": "Apply /cinema-studio: Single-command enterprise free-first AI Filmmaking & Blotato-Style Multi-Platform Publishing MCP + Rust Hot-Path CLI (cinema-core). Built from genuine Higgsfield workshop .skill DNA, higgsfield-ai/skills v0.14.0, @HiggsfieldAI YouTube…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5650,11 +5650,11 @@
       {
         "name": "cinetic-studio",
         "category": "VAULT-TIER2",
-        "usecase": "Create, score and deliver original launch ads, product updates, feature films, visual articles, motion graphics, animated UI, kinetic typography and VFX. Start from a short brief with or without video references. Use for pacing, motion\u2026",
-        "desc": "Create, score and deliver original launch ads, product updates, feature films, visual articles, motion graphics, animated UI, kinetic typography and VFX. Start from a short brief with or without video references. Use for pacing, motion\u2026"
+        "usecase": "Create, score and deliver original launch ads, product updates, feature films, visual articles, motion graphics, animated UI, kinetic typography and VFX. Start from a short brief with or without video references. Use for pacing, motion…",
+        "desc": "Create, score and deliver original launch ads, product updates, feature films, visual articles, motion graphics, animated UI, kinetic typography and VFX. Start from a short brief with or without video references. Use for pacing, motion…"
       }
     ],
-    "prompt": "Apply /cinetic-studio: Create, score and deliver original launch ads, product updates, feature films, visual articles, motion graphics, animated UI, kinetic typography and VFX. Start from a short brief with or without video references. Use for pacing, motion\u2026",
+    "prompt": "Apply /cinetic-studio: Create, score and deliver original launch ads, product updates, feature films, visual articles, motion graphics, animated UI, kinetic typography and VFX. Start from a short brief with or without video references. Use for pacing, motion…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5701,11 +5701,11 @@
       {
         "name": "cube-admin",
         "category": "VAULT-TIER2",
-        "usecase": "Administer a Cube tenant \u2014 users, groups, user attributes, access policies, tenant settings, API keys, SCIM provisioning and OIDC \u2014 using the Cube CLI. Use whenever someone wants to manage who can access what: add or remove a user, grant\u2026",
-        "desc": "Administer a Cube tenant \u2014 users, groups, user attributes, access policies, tenant settings, API keys, SCIM provisioning and OIDC \u2014 using the Cube CLI. Use whenever someone wants to manage who can access what: add or remove a user, grant\u2026"
+        "usecase": "Administer a Cube tenant — users, groups, user attributes, access policies, tenant settings, API keys, SCIM provisioning and OIDC — using the Cube CLI. Use whenever someone wants to manage who can access what: add or remove a user, grant…",
+        "desc": "Administer a Cube tenant — users, groups, user attributes, access policies, tenant settings, API keys, SCIM provisioning and OIDC — using the Cube CLI. Use whenever someone wants to manage who can access what: add or remove a user, grant…"
       }
     ],
-    "prompt": "Apply /cube-admin: Administer a Cube tenant \u2014 users, groups, user attributes, access policies, tenant settings, API keys, SCIM provisioning and OIDC \u2014 using the Cube CLI. Use whenever someone wants to manage who can access what: add or remove a user, grant\u2026",
+    "prompt": "Apply /cube-admin: Administer a Cube tenant — users, groups, user attributes, access policies, tenant settings, API keys, SCIM provisioning and OIDC — using the Cube CLI. Use whenever someone wants to manage who can access what: add or remove a user, grant…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5727,11 +5727,11 @@
       {
         "name": "cube-build-content",
         "category": "VAULT-TIER2",
-        "usecase": "Create and update saved content in Cube \u2014 workbooks, reports, dashboards, folders and scheduled notifications \u2014 through the Cube MCP tools or the Cube CLI. Use whenever someone wants to build or change something people will look at: make a\u2026",
-        "desc": "Create and update saved content in Cube \u2014 workbooks, reports, dashboards, folders and scheduled notifications \u2014 through the Cube MCP tools or the Cube CLI. Use whenever someone wants to build or change something people will look at: make a\u2026"
+        "usecase": "Create and update saved content in Cube — workbooks, reports, dashboards, folders and scheduled notifications — through the Cube MCP tools or the Cube CLI. Use whenever someone wants to build or change something people will look at: make a…",
+        "desc": "Create and update saved content in Cube — workbooks, reports, dashboards, folders and scheduled notifications — through the Cube MCP tools or the Cube CLI. Use whenever someone wants to build or change something people will look at: make a…"
       }
     ],
-    "prompt": "Apply /cube-build-content: Create and update saved content in Cube \u2014 workbooks, reports, dashboards, folders and scheduled notifications \u2014 through the Cube MCP tools or the Cube CLI. Use whenever someone wants to build or change something people will look at: make a\u2026",
+    "prompt": "Apply /cube-build-content: Create and update saved content in Cube — workbooks, reports, dashboards, folders and scheduled notifications — through the Cube MCP tools or the Cube CLI. Use whenever someone wants to build or change something people will look at: make a…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5753,11 +5753,11 @@
       {
         "name": "cube-build-model",
         "category": "VAULT-TIER2",
-        "usecase": "Author and change a Cube semantic model \u2014 add or edit cubes, views, measures, dimensions, joins and pre-aggregations in YAML \u2014 on a dev-mode branch through the Cube MCP tools or the Cube CLI, then commit and build. Use whenever someone\u2026",
-        "desc": "Author and change a Cube semantic model \u2014 add or edit cubes, views, measures, dimensions, joins and pre-aggregations in YAML \u2014 on a dev-mode branch through the Cube MCP tools or the Cube CLI, then commit and build. Use whenever someone\u2026"
+        "usecase": "Author and change a Cube semantic model — add or edit cubes, views, measures, dimensions, joins and pre-aggregations in YAML — on a dev-mode branch through the Cube MCP tools or the Cube CLI, then commit and build. Use whenever someone…",
+        "desc": "Author and change a Cube semantic model — add or edit cubes, views, measures, dimensions, joins and pre-aggregations in YAML — on a dev-mode branch through the Cube MCP tools or the Cube CLI, then commit and build. Use whenever someone…"
       }
     ],
-    "prompt": "Apply /cube-build-model: Author and change a Cube semantic model \u2014 add or edit cubes, views, measures, dimensions, joins and pre-aggregations in YAML \u2014 on a dev-mode branch through the Cube MCP tools or the Cube CLI, then commit and build. Use whenever someone\u2026",
+    "prompt": "Apply /cube-build-model: Author and change a Cube semantic model — add or edit cubes, views, measures, dimensions, joins and pre-aggregations in YAML — on a dev-mode branch through the Cube MCP tools or the Cube CLI, then commit and build. Use whenever someone…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5779,11 +5779,11 @@
       {
         "name": "cube-configure-agent",
         "category": "VAULT-TIER2",
-        "usecase": "Inspect and tune Cube's in-product AI agent \u2014 its rules, certified queries and Agent Skills \u2014 by authoring markdown in the semantic model, through the Cube MCP tools or the Cube CLI. Use whenever someone wants the Cube agent to answer\u2026",
-        "desc": "Inspect and tune Cube's in-product AI agent \u2014 its rules, certified queries and Agent Skills \u2014 by authoring markdown in the semantic model, through the Cube MCP tools or the Cube CLI. Use whenever someone wants the Cube agent to answer\u2026"
+        "usecase": "Inspect and tune Cube's in-product AI agent — its rules, certified queries and Agent Skills — by authoring markdown in the semantic model, through the Cube MCP tools or the Cube CLI. Use whenever someone wants the Cube agent to answer…",
+        "desc": "Inspect and tune Cube's in-product AI agent — its rules, certified queries and Agent Skills — by authoring markdown in the semantic model, through the Cube MCP tools or the Cube CLI. Use whenever someone wants the Cube agent to answer…"
       }
     ],
-    "prompt": "Apply /cube-configure-agent: Inspect and tune Cube's in-product AI agent \u2014 its rules, certified queries and Agent Skills \u2014 by authoring markdown in the semantic model, through the Cube MCP tools or the Cube CLI. Use whenever someone wants the Cube agent to answer\u2026",
+    "prompt": "Apply /cube-configure-agent: Inspect and tune Cube's in-product AI agent — its rules, certified queries and Agent Skills — by authoring markdown in the semantic model, through the Cube MCP tools or the Cube CLI. Use whenever someone wants the Cube agent to answer…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5804,11 +5804,11 @@
       {
         "name": "cube-deploy",
         "category": "VAULT-TIER2",
-        "usecase": "Manage Cube deployments and their lifecycle \u2014 create deployments, deploy a project, check build status, manage environments and environment variables, connect a GitHub repo, and tail logs \u2014 using the Cube CLI. Use whenever someone wants to\u2026",
-        "desc": "Manage Cube deployments and their lifecycle \u2014 create deployments, deploy a project, check build status, manage environments and environment variables, connect a GitHub repo, and tail logs \u2014 using the Cube CLI. Use whenever someone wants to\u2026"
+        "usecase": "Manage Cube deployments and their lifecycle — create deployments, deploy a project, check build status, manage environments and environment variables, connect a GitHub repo, and tail logs — using the Cube CLI. Use whenever someone wants to…",
+        "desc": "Manage Cube deployments and their lifecycle — create deployments, deploy a project, check build status, manage environments and environment variables, connect a GitHub repo, and tail logs — using the Cube CLI. Use whenever someone wants to…"
       }
     ],
-    "prompt": "Apply /cube-deploy: Manage Cube deployments and their lifecycle \u2014 create deployments, deploy a project, check build status, manage environments and environment variables, connect a GitHub repo, and tail logs \u2014 using the Cube CLI. Use whenever someone wants to\u2026",
+    "prompt": "Apply /cube-deploy: Manage Cube deployments and their lifecycle — create deployments, deploy a project, check build status, manage environments and environment variables, connect a GitHub repo, and tail logs — using the Cube CLI. Use whenever someone wants to…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5829,11 +5829,11 @@
       {
         "name": "cube-embed",
         "category": "VAULT-TIER2",
-        "usecase": "Set up and debug Cube embedded analytics \u2014 embed sessions, embed tokens, embeddable dashboards and embed tenants \u2014 using the Cube CLI. Use whenever someone is shipping Cube analytics inside their own product: mint a session for an end\u2026",
-        "desc": "Set up and debug Cube embedded analytics \u2014 embed sessions, embed tokens, embeddable dashboards and embed tenants \u2014 using the Cube CLI. Use whenever someone is shipping Cube analytics inside their own product: mint a session for an end\u2026"
+        "usecase": "Set up and debug Cube embedded analytics — embed sessions, embed tokens, embeddable dashboards and embed tenants — using the Cube CLI. Use whenever someone is shipping Cube analytics inside their own product: mint a session for an end…",
+        "desc": "Set up and debug Cube embedded analytics — embed sessions, embed tokens, embeddable dashboards and embed tenants — using the Cube CLI. Use whenever someone is shipping Cube analytics inside their own product: mint a session for an end…"
       }
     ],
-    "prompt": "Apply /cube-embed: Set up and debug Cube embedded analytics \u2014 embed sessions, embed tokens, embeddable dashboards and embed tenants \u2014 using the Cube CLI. Use whenever someone is shipping Cube analytics inside their own product: mint a session for an end\u2026",
+    "prompt": "Apply /cube-embed: Set up and debug Cube embedded analytics — embed sessions, embed tokens, embeddable dashboards and embed tenants — using the Cube CLI. Use whenever someone is shipping Cube analytics inside their own product: mint a session for an end…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5855,11 +5855,11 @@
       {
         "name": "cube-explore-content",
         "category": "VAULT-TIER2",
-        "usecase": "Find and inspect saved content in a Cube workspace \u2014 workbooks, dashboards, reports, folders and scheduled notifications \u2014 using the Cube CLI, or the Cube MCP tools for content you already have a link to. Use whenever someone wants to know\u2026",
-        "desc": "Find and inspect saved content in a Cube workspace \u2014 workbooks, dashboards, reports, folders and scheduled notifications \u2014 using the Cube CLI, or the Cube MCP tools for content you already have a link to. Use whenever someone wants to know\u2026"
+        "usecase": "Find and inspect saved content in a Cube workspace — workbooks, dashboards, reports, folders and scheduled notifications — using the Cube CLI, or the Cube MCP tools for content you already have a link to. Use whenever someone wants to know…",
+        "desc": "Find and inspect saved content in a Cube workspace — workbooks, dashboards, reports, folders and scheduled notifications — using the Cube CLI, or the Cube MCP tools for content you already have a link to. Use whenever someone wants to know…"
       }
     ],
-    "prompt": "Apply /cube-explore-content: Find and inspect saved content in a Cube workspace \u2014 workbooks, dashboards, reports, folders and scheduled notifications \u2014 using the Cube CLI, or the Cube MCP tools for content you already have a link to. Use whenever someone wants to know\u2026",
+    "prompt": "Apply /cube-explore-content: Find and inspect saved content in a Cube workspace — workbooks, dashboards, reports, folders and scheduled notifications — using the Cube CLI, or the Cube MCP tools for content you already have a link to. Use whenever someone wants to know…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5881,11 +5881,11 @@
       {
         "name": "cube-explore-model",
         "category": "VAULT-TIER2",
-        "usecase": "Search and inspect a Cube semantic model \u2014 cubes, views, measures, dimensions, joins, and the files they live in \u2014 through the Cube MCP tools or the Cube CLI. Use whenever someone wants to know what data is available in Cube, where a\u2026",
-        "desc": "Search and inspect a Cube semantic model \u2014 cubes, views, measures, dimensions, joins, and the files they live in \u2014 through the Cube MCP tools or the Cube CLI. Use whenever someone wants to know what data is available in Cube, where a\u2026"
+        "usecase": "Search and inspect a Cube semantic model — cubes, views, measures, dimensions, joins, and the files they live in — through the Cube MCP tools or the Cube CLI. Use whenever someone wants to know what data is available in Cube, where a…",
+        "desc": "Search and inspect a Cube semantic model — cubes, views, measures, dimensions, joins, and the files they live in — through the Cube MCP tools or the Cube CLI. Use whenever someone wants to know what data is available in Cube, where a…"
       }
     ],
-    "prompt": "Apply /cube-explore-model: Search and inspect a Cube semantic model \u2014 cubes, views, measures, dimensions, joins, and the files they live in \u2014 through the Cube MCP tools or the Cube CLI. Use whenever someone wants to know what data is available in Cube, where a\u2026",
+    "prompt": "Apply /cube-explore-model: Search and inspect a Cube semantic model — cubes, views, measures, dimensions, joins, and the files they live in — through the Cube MCP tools or the Cube CLI. Use whenever someone wants to know what data is available in Cube, where a…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5907,11 +5907,11 @@
       {
         "name": "cube-run-query",
         "category": "VAULT-TIER2",
-        "usecase": "Run queries against a Cube deployment's semantic layer and interpret the results \u2014 through the Cube MCP tools when they are connected, or the Cube CLI from a terminal. Use whenever someone wants numbers out of Cube \u2014 pull a metric, check a\u2026",
-        "desc": "Run queries against a Cube deployment's semantic layer and interpret the results \u2014 through the Cube MCP tools when they are connected, or the Cube CLI from a terminal. Use whenever someone wants numbers out of Cube \u2014 pull a metric, check a\u2026"
+        "usecase": "Run queries against a Cube deployment's semantic layer and interpret the results — through the Cube MCP tools when they are connected, or the Cube CLI from a terminal. Use whenever someone wants numbers out of Cube — pull a metric, check a…",
+        "desc": "Run queries against a Cube deployment's semantic layer and interpret the results — through the Cube MCP tools when they are connected, or the Cube CLI from a terminal. Use whenever someone wants numbers out of Cube — pull a metric, check a…"
       }
     ],
-    "prompt": "Apply /cube-run-query: Run queries against a Cube deployment's semantic layer and interpret the results \u2014 through the Cube MCP tools when they are connected, or the Cube CLI from a terminal. Use whenever someone wants numbers out of Cube \u2014 pull a metric, check a\u2026",
+    "prompt": "Apply /cube-run-query: Run queries against a Cube deployment's semantic layer and interpret the results — through the Cube MCP tools when they are connected, or the Cube CLI from a terminal. Use whenever someone wants numbers out of Cube — pull a metric, check a…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5932,11 +5932,11 @@
       {
         "name": "deja-search",
         "category": "VAULT-TIER2",
-        "usecase": "deja-vu memory \u2014 search the user's past AI coding sessions with the deja CLI. Holds what they already settled and never wrote into the repo (naming rules, banned or already-tried tools, required checks before merge, preferred values, who\u2026",
-        "desc": "deja-vu memory \u2014 search the user's past AI coding sessions with the deja CLI. Holds what they already settled and never wrote into the repo (naming rules, banned or already-tried tools, required checks before merge, preferred values, who\u2026"
+        "usecase": "deja-vu memory — search the user's past AI coding sessions with the deja CLI. Holds what they already settled and never wrote into the repo (naming rules, banned or already-tried tools, required checks before merge, preferred values, who…",
+        "desc": "deja-vu memory — search the user's past AI coding sessions with the deja CLI. Holds what they already settled and never wrote into the repo (naming rules, banned or already-tried tools, required checks before merge, preferred values, who…"
       }
     ],
-    "prompt": "Apply /deja-search: deja-vu memory \u2014 search the user's past AI coding sessions with the deja CLI. Holds what they already settled and never wrote into the repo (naming rules, banned or already-tried tools, required checks before merge, preferred values, who\u2026",
+    "prompt": "Apply /deja-search: deja-vu memory — search the user's past AI coding sessions with the deja CLI. Holds what they already settled and never wrote into the repo (naming rules, banned or already-tried tools, required checks before merge, preferred values, who…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5957,11 +5957,11 @@
       {
         "name": "diagram-design",
         "category": "VAULT-TIER2",
-        "usecase": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested\u2026",
-        "desc": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested\u2026"
+        "usecase": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested…",
+        "desc": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested…"
       }
     ],
-    "prompt": "Apply /diagram-design: Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested\u2026",
+    "prompt": "Apply /diagram-design: Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -5983,11 +5983,11 @@
       {
         "name": "diorama-enterprise-video",
         "category": "VAULT-TIER2",
-        "usecase": "Enterprise high-pitch corporate & viral 2.5D/3D Stick-Diorama + WebGL Video-Gen skill. Unifies Antigravity Playbook Build 1 (12-skill stack), Build 2 (Neon/Hydrogen /swarm + @qa-critic), Meta Muse shot cards, local Voice Studio / Kokoro\u2026",
-        "desc": "Enterprise high-pitch corporate & viral 2.5D/3D Stick-Diorama + WebGL Video-Gen skill. Unifies Antigravity Playbook Build 1 (12-skill stack), Build 2 (Neon/Hydrogen /swarm + @qa-critic), Meta Muse shot cards, local Voice Studio / Kokoro\u2026"
+        "usecase": "Enterprise high-pitch corporate & viral 2.5D/3D Stick-Diorama + WebGL Video-Gen skill. Unifies Antigravity Playbook Build 1 (12-skill stack), Build 2 (Neon/Hydrogen /swarm + @qa-critic), Meta Muse shot cards, local Voice Studio / Kokoro…",
+        "desc": "Enterprise high-pitch corporate & viral 2.5D/3D Stick-Diorama + WebGL Video-Gen skill. Unifies Antigravity Playbook Build 1 (12-skill stack), Build 2 (Neon/Hydrogen /swarm + @qa-critic), Meta Muse shot cards, local Voice Studio / Kokoro…"
       }
     ],
-    "prompt": "Apply /diorama-enterprise-video: Enterprise high-pitch corporate & viral 2.5D/3D Stick-Diorama + WebGL Video-Gen skill. Unifies Antigravity Playbook Build 1 (12-skill stack), Build 2 (Neon/Hydrogen /swarm + @qa-critic), Meta Muse shot cards, local Voice Studio / Kokoro\u2026",
+    "prompt": "Apply /diorama-enterprise-video: Enterprise high-pitch corporate & viral 2.5D/3D Stick-Diorama + WebGL Video-Gen skill. Unifies Antigravity Playbook Build 1 (12-skill stack), Build 2 (Neon/Hydrogen /swarm + @qa-critic), Meta Muse shot cards, local Voice Studio / Kokoro…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6009,11 +6009,11 @@
       {
         "name": "enterprise-bridge-orchestrator",
         "category": "VAULT-TIER2",
-        "usecase": "Thin enterprise orchestrator chaining craft-anything (CA MCP), re-connector / reverse-engineer-anything (REA CLI), bridge-anything (REST/MCP/CLI bridge), and cli-anything-hub without merging or modifying upstream skills. Use when\u2026",
-        "desc": "Thin enterprise orchestrator chaining craft-anything (CA MCP), re-connector / reverse-engineer-anything (REA CLI), bridge-anything (REST/MCP/CLI bridge), and cli-anything-hub without merging or modifying upstream skills. Use when\u2026"
+        "usecase": "Thin enterprise orchestrator chaining craft-anything (CA MCP), re-connector / reverse-engineer-anything (REA CLI), bridge-anything (REST/MCP/CLI bridge), and cli-anything-hub without merging or modifying upstream skills. Use when…",
+        "desc": "Thin enterprise orchestrator chaining craft-anything (CA MCP), re-connector / reverse-engineer-anything (REA CLI), bridge-anything (REST/MCP/CLI bridge), and cli-anything-hub without merging or modifying upstream skills. Use when…"
       }
     ],
-    "prompt": "Apply /enterprise-bridge-orchestrator: Thin enterprise orchestrator chaining craft-anything (CA MCP), re-connector / reverse-engineer-anything (REA CLI), bridge-anything (REST/MCP/CLI bridge), and cli-anything-hub without merging or modifying upstream skills. Use when\u2026",
+    "prompt": "Apply /enterprise-bridge-orchestrator: Thin enterprise orchestrator chaining craft-anything (CA MCP), re-connector / reverse-engineer-anything (REA CLI), bridge-anything (REST/MCP/CLI bridge), and cli-anything-hub without merging or modifying upstream skills. Use when…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6034,11 +6034,11 @@
       {
         "name": "excaliflow-diagrams",
         "category": "VAULT-TIER2",
-        "usecase": "Auto-trigger animated hand-drawn architecture and data-flow diagrams using the installed ExcaliFlow MCP App (`excaliflow`). Trigger explicitly with words like \"excaliflow\", \"EXCALIFLOW\", \"animated diagram\", \"pulse flow\", or \"draw flow\"\u2026",
-        "desc": "Auto-trigger animated hand-drawn architecture and data-flow diagrams using the installed ExcaliFlow MCP App (`excaliflow`). Trigger explicitly with words like \"excaliflow\", \"EXCALIFLOW\", \"animated diagram\", \"pulse flow\", or \"draw flow\"\u2026"
+        "usecase": "Auto-trigger animated hand-drawn architecture and data-flow diagrams using the installed ExcaliFlow MCP App (`excaliflow`). Trigger explicitly with words like \"excaliflow\", \"EXCALIFLOW\", \"animated diagram\", \"pulse flow\", or \"draw flow\"…",
+        "desc": "Auto-trigger animated hand-drawn architecture and data-flow diagrams using the installed ExcaliFlow MCP App (`excaliflow`). Trigger explicitly with words like \"excaliflow\", \"EXCALIFLOW\", \"animated diagram\", \"pulse flow\", or \"draw flow\"…"
       }
     ],
-    "prompt": "Apply /excaliflow-diagrams: Auto-trigger animated hand-drawn architecture and data-flow diagrams using the installed ExcaliFlow MCP App (`excaliflow`). Trigger explicitly with words like \"excaliflow\", \"EXCALIFLOW\", \"animated diagram\", \"pulse flow\", or \"draw flow\"\u2026",
+    "prompt": "Apply /excaliflow-diagrams: Auto-trigger animated hand-drawn architecture and data-flow diagrams using the installed ExcaliFlow MCP App (`excaliflow`). Trigger explicitly with words like \"excaliflow\", \"EXCALIFLOW\", \"animated diagram\", \"pulse flow\", or \"draw flow\"…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6059,11 +6059,11 @@
       {
         "name": "fast-anything",
         "category": "VAULT-TIER2",
-        "usecase": "Profile slow Python, Node/TypeScript, and 13 other language workloads and verify speedups in an isolated copy before applying. Uses the isolated Node 24 CLI wrapper at /home/ubuntu/ops/bin/fast-anything (no global Node 20 mutation, no\u2026",
-        "desc": "Profile slow Python, Node/TypeScript, and 13 other language workloads and verify speedups in an isolated copy before applying. Uses the isolated Node 24 CLI wrapper at /home/ubuntu/ops/bin/fast-anything (no global Node 20 mutation, no\u2026"
+        "usecase": "Profile slow Python, Node/TypeScript, and 13 other language workloads and verify speedups in an isolated copy before applying. Uses the isolated Node 24 CLI wrapper at /home/ubuntu/ops/bin/fast-anything (no global Node 20 mutation, no…",
+        "desc": "Profile slow Python, Node/TypeScript, and 13 other language workloads and verify speedups in an isolated copy before applying. Uses the isolated Node 24 CLI wrapper at /home/ubuntu/ops/bin/fast-anything (no global Node 20 mutation, no…"
       }
     ],
-    "prompt": "Apply /fast-anything: Profile slow Python, Node/TypeScript, and 13 other language workloads and verify speedups in an isolated copy before applying. Uses the isolated Node 24 CLI wrapper at /home/ubuntu/ops/bin/fast-anything (no global Node 20 mutation, no\u2026",
+    "prompt": "Apply /fast-anything: Profile slow Python, Node/TypeScript, and 13 other language workloads and verify speedups in an isolated copy before applying. Uses the isolated Node 24 CLI wrapper at /home/ubuntu/ops/bin/fast-anything (no global Node 20 mutation, no…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6085,11 +6085,11 @@
       {
         "name": "finance-ai-agents",
         "category": "VAULT-TIER2",
-        "usecase": "Reference and blueprint for building financial AI agents using PacktPublishing/Building-AI-Agents-for-Finance (MIT). Use when building, comparing, or evaluating AI agents for finance (first-principles tool loops, multi-framework bake-offs\u2026",
-        "desc": "Reference and blueprint for building financial AI agents using PacktPublishing/Building-AI-Agents-for-Finance (MIT). Use when building, comparing, or evaluating AI agents for finance (first-principles tool loops, multi-framework bake-offs\u2026"
+        "usecase": "Reference and blueprint for building financial AI agents using PacktPublishing/Building-AI-Agents-for-Finance (MIT). Use when building, comparing, or evaluating AI agents for finance (first-principles tool loops, multi-framework bake-offs…",
+        "desc": "Reference and blueprint for building financial AI agents using PacktPublishing/Building-AI-Agents-for-Finance (MIT). Use when building, comparing, or evaluating AI agents for finance (first-principles tool loops, multi-framework bake-offs…"
       }
     ],
-    "prompt": "Apply /finance-ai-agents: Reference and blueprint for building financial AI agents using PacktPublishing/Building-AI-Agents-for-Finance (MIT). Use when building, comparing, or evaluating AI agents for finance (first-principles tool loops, multi-framework bake-offs\u2026",
+    "prompt": "Apply /finance-ai-agents: Reference and blueprint for building financial AI agents using PacktPublishing/Building-AI-Agents-for-Finance (MIT). Use when building, comparing, or evaluating AI agents for finance (first-principles tool loops, multi-framework bake-offs…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6134,11 +6134,11 @@
       {
         "name": "gotenberg-doc-engine",
         "category": "VAULT-TIER2",
-        "usecase": "Universal document conversion, PDF generation, merge, split, and transformation engine. Trigger with 'GOTENBERG'. Converts Markdown, HTML, Office documents (DOCX, XLSX, PPTX) into PDFs and performs PDF operations using Gotenberg API or\u2026",
-        "desc": "Universal document conversion, PDF generation, merge, split, and transformation engine. Trigger with 'GOTENBERG'. Converts Markdown, HTML, Office documents (DOCX, XLSX, PPTX) into PDFs and performs PDF operations using Gotenberg API or\u2026"
+        "usecase": "Universal document conversion, PDF generation, merge, split, and transformation engine. Trigger with 'GOTENBERG'. Converts Markdown, HTML, Office documents (DOCX, XLSX, PPTX) into PDFs and performs PDF operations using Gotenberg API or…",
+        "desc": "Universal document conversion, PDF generation, merge, split, and transformation engine. Trigger with 'GOTENBERG'. Converts Markdown, HTML, Office documents (DOCX, XLSX, PPTX) into PDFs and performs PDF operations using Gotenberg API or…"
       }
     ],
-    "prompt": "Apply /gotenberg-doc-engine: Universal document conversion, PDF generation, merge, split, and transformation engine. Trigger with 'GOTENBERG'. Converts Markdown, HTML, Office documents (DOCX, XLSX, PPTX) into PDFs and performs PDF operations using Gotenberg API or\u2026",
+    "prompt": "Apply /gotenberg-doc-engine: Universal document conversion, PDF generation, merge, split, and transformation engine. Trigger with 'GOTENBERG'. Converts Markdown, HTML, Office documents (DOCX, XLSX, PPTX) into PDFs and performs PDF operations using Gotenberg API or…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6210,11 +6210,11 @@
       {
         "name": "hyperframes-registry",
         "category": "VAULT-TIER2",
-        "usecase": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT\u2026",
-        "desc": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT\u2026"
+        "usecase": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT…",
+        "desc": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT…"
       }
     ],
-    "prompt": "Apply /hyperframes-registry: About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT\u2026",
+    "prompt": "Apply /hyperframes-registry: About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6285,11 +6285,11 @@
       {
         "name": "invideo",
         "category": "VAULT-TIER2",
-        "usecase": "Use for any video job: make, edit, trim, stitch, caption or grade clips; ads, launches, product and personal videos, invitations, intros, explainers, films, shorts. Unlike an ffmpeg script, each edit lands on a timeline the person can see\u2026",
-        "desc": "Use for any video job: make, edit, trim, stitch, caption or grade clips; ads, launches, product and personal videos, invitations, intros, explainers, films, shorts. Unlike an ffmpeg script, each edit lands on a timeline the person can see\u2026"
+        "usecase": "Use for any video job: make, edit, trim, stitch, caption or grade clips; ads, launches, product and personal videos, invitations, intros, explainers, films, shorts. Unlike an ffmpeg script, each edit lands on a timeline the person can see…",
+        "desc": "Use for any video job: make, edit, trim, stitch, caption or grade clips; ads, launches, product and personal videos, invitations, intros, explainers, films, shorts. Unlike an ffmpeg script, each edit lands on a timeline the person can see…"
       }
     ],
-    "prompt": "Apply /invideo: Use for any video job: make, edit, trim, stitch, caption or grade clips; ads, launches, product and personal videos, invitations, intros, explainers, films, shorts. Unlike an ffmpeg script, each edit lands on a timeline the person can see\u2026",
+    "prompt": "Apply /invideo: Use for any video job: make, edit, trim, stitch, caption or grade clips; ads, launches, product and personal videos, invitations, intros, explainers, films, shorts. Unlike an ffmpeg script, each edit lands on a timeline the person can see…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6433,11 +6433,11 @@
       {
         "name": "media-use",
         "category": "VAULT-TIER2",
-        "usecase": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also\u2026",
-        "desc": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also\u2026"
+        "usecase": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also…",
+        "desc": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also…"
       }
     ],
-    "prompt": "Apply /media-use: Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also\u2026",
+    "prompt": "Apply /media-use: Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6484,11 +6484,11 @@
       {
         "name": "muse-video-2-director",
         "category": "VAULT-TIER2",
-        "usecase": "Writes cinematic, ready-to-paste prompts for Meta's Muse Video 2 (muse-video-2.0), in the Muse app or through the API. Use it whenever someone wants a video, clip, shot, scene, ad, reel, trailer, music video or short film made with Muse or\u2026",
-        "desc": "Writes cinematic, ready-to-paste prompts for Meta's Muse Video 2 (muse-video-2.0), in the Muse app or through the API. Use it whenever someone wants a video, clip, shot, scene, ad, reel, trailer, music video or short film made with Muse or\u2026"
+        "usecase": "Writes cinematic, ready-to-paste prompts for Meta's Muse Video 2 (muse-video-2.0), in the Muse app or through the API. Use it whenever someone wants a video, clip, shot, scene, ad, reel, trailer, music video or short film made with Muse or…",
+        "desc": "Writes cinematic, ready-to-paste prompts for Meta's Muse Video 2 (muse-video-2.0), in the Muse app or through the API. Use it whenever someone wants a video, clip, shot, scene, ad, reel, trailer, music video or short film made with Muse or…"
       }
     ],
-    "prompt": "Apply /muse-video-2-director: Writes cinematic, ready-to-paste prompts for Meta's Muse Video 2 (muse-video-2.0), in the Muse app or through the API. Use it whenever someone wants a video, clip, shot, scene, ad, reel, trailer, music video or short film made with Muse or\u2026",
+    "prompt": "Apply /muse-video-2-director: Writes cinematic, ready-to-paste prompts for Meta's Muse Video 2 (muse-video-2.0), in the Muse app or through the API. Use it whenever someone wants a video, clip, shot, scene, ad, reel, trailer, music video or short film made with Muse or…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6537,11 +6537,11 @@
       {
         "name": "notion-doc-email-triage",
         "category": "VAULT-TIER2",
-        "usecase": "Live Notion-Doc-driven email triage agent for connected Gmail accounts (gmail-zahran OAuth2 + azengineeringapp@gmail.com IMAP). Reads the triage prompt directly from Notion, classifies unread mail, drafts replies (never auto-sends)\u2026",
-        "desc": "Live Notion-Doc-driven email triage agent for connected Gmail accounts (gmail-zahran OAuth2 + azengineeringapp@gmail.com IMAP). Reads the triage prompt directly from Notion, classifies unread mail, drafts replies (never auto-sends)\u2026"
+        "usecase": "Live Notion-Doc-driven email triage agent for connected Gmail accounts (gmail-zahran OAuth2 + azengineeringapp@gmail.com IMAP). Reads the triage prompt directly from Notion, classifies unread mail, drafts replies (never auto-sends)…",
+        "desc": "Live Notion-Doc-driven email triage agent for connected Gmail accounts (gmail-zahran OAuth2 + azengineeringapp@gmail.com IMAP). Reads the triage prompt directly from Notion, classifies unread mail, drafts replies (never auto-sends)…"
       }
     ],
-    "prompt": "Apply /notion-doc-email-triage: Live Notion-Doc-driven email triage agent for connected Gmail accounts (gmail-zahran OAuth2 + azengineeringapp@gmail.com IMAP). Reads the triage prompt directly from Notion, classifies unread mail, drafts replies (never auto-sends)\u2026",
+    "prompt": "Apply /notion-doc-email-triage: Live Notion-Doc-driven email triage agent for connected Gmail accounts (gmail-zahran OAuth2 + azengineeringapp@gmail.com IMAP). Reads the triage prompt directly from Notion, classifies unread mail, drafts replies (never auto-sends)…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6562,11 +6562,11 @@
       {
         "name": "quantum-safe",
         "category": "VAULT-TIER2",
-        "usecase": "Migrates an existing codebase to post-quantum cryptography, or sets up a new project quantum-safe from the start, without breaking it. Inventories RSA/ECDSA/ECDH/X25519/Ed25519/DH/DSA use in code, dependencies, TLS/SSH config, JWTs\u2026",
-        "desc": "Migrates an existing codebase to post-quantum cryptography, or sets up a new project quantum-safe from the start, without breaking it. Inventories RSA/ECDSA/ECDH/X25519/Ed25519/DH/DSA use in code, dependencies, TLS/SSH config, JWTs\u2026"
+        "usecase": "Migrates an existing codebase to post-quantum cryptography, or sets up a new project quantum-safe from the start, without breaking it. Inventories RSA/ECDSA/ECDH/X25519/Ed25519/DH/DSA use in code, dependencies, TLS/SSH config, JWTs…",
+        "desc": "Migrates an existing codebase to post-quantum cryptography, or sets up a new project quantum-safe from the start, without breaking it. Inventories RSA/ECDSA/ECDH/X25519/Ed25519/DH/DSA use in code, dependencies, TLS/SSH config, JWTs…"
       }
     ],
-    "prompt": "Apply /quantum-safe: Migrates an existing codebase to post-quantum cryptography, or sets up a new project quantum-safe from the start, without breaking it. Inventories RSA/ECDSA/ECDH/X25519/Ed25519/DH/DSA use in code, dependencies, TLS/SSH config, JWTs\u2026",
+    "prompt": "Apply /quantum-safe: Migrates an existing codebase to post-quantum cryptography, or sets up a new project quantum-safe from the start, without breaking it. Inventories RSA/ECDSA/ECDH/X25519/Ed25519/DH/DSA use in code, dependencies, TLS/SSH config, JWTs…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6613,11 +6613,11 @@
       {
         "name": "rust-anything",
         "category": "VAULT-TIER2",
-        "usecase": "Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI or MCP tools, from one hot function up to a whole app rewritten as a pure Rust app - profile, plan\u2026",
-        "desc": "Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI or MCP tools, from one hot function up to a whole app rewritten as a pure Rust app - profile, plan\u2026"
+        "usecase": "Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI or MCP tools, from one hot function up to a whole app rewritten as a pure Rust app - profile, plan…",
+        "desc": "Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI or MCP tools, from one hot function up to a whole app rewritten as a pure Rust app - profile, plan…"
       }
     ],
-    "prompt": "Apply /rust-anything: Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI or MCP tools, from one hot function up to a whole app rewritten as a pure Rust app - profile, plan\u2026",
+    "prompt": "Apply /rust-anything: Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI or MCP tools, from one hot function up to a whole app rewritten as a pure Rust app - profile, plan…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6713,11 +6713,11 @@
       {
         "name": "to-tickets",
         "category": "VAULT-TIER2",
-        "usecase": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real\u2026",
-        "desc": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real\u2026"
+        "usecase": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real…",
+        "desc": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real…"
       }
     ],
-    "prompt": "Apply /to-tickets: Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real\u2026",
+    "prompt": "Apply /to-tickets: Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6762,11 +6762,11 @@
       {
         "name": "viral-remake-studio",
         "category": "VAULT-TIER2",
-        "usecase": "Lightweight zero-daemon workflow for tearing down viral social videos and image carousels (TikTok, Instagram, YouTube, X, Threads, LinkedIn) into structured storyboards and HTML carousel specs, then routing production to existing\u2026",
-        "desc": "Lightweight zero-daemon workflow for tearing down viral social videos and image carousels (TikTok, Instagram, YouTube, X, Threads, LinkedIn) into structured storyboards and HTML carousel specs, then routing production to existing\u2026"
+        "usecase": "Lightweight zero-daemon workflow for tearing down viral social videos and image carousels (TikTok, Instagram, YouTube, X, Threads, LinkedIn) into structured storyboards and HTML carousel specs, then routing production to existing…",
+        "desc": "Lightweight zero-daemon workflow for tearing down viral social videos and image carousels (TikTok, Instagram, YouTube, X, Threads, LinkedIn) into structured storyboards and HTML carousel specs, then routing production to existing…"
       }
     ],
-    "prompt": "Apply /viral-remake-studio: Lightweight zero-daemon workflow for tearing down viral social videos and image carousels (TikTok, Instagram, YouTube, X, Threads, LinkedIn) into structured storyboards and HTML carousel specs, then routing production to existing\u2026",
+    "prompt": "Apply /viral-remake-studio: Lightweight zero-daemon workflow for tearing down viral social videos and image carousels (TikTok, Instagram, YouTube, X, Threads, LinkedIn) into structured storyboards and HTML carousel specs, then routing production to existing…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6889,11 +6889,11 @@
       {
         "name": "agentpilot",
         "category": "VAULT-RECOVERED",
-        "usecase": "Autonomous iterative optimization engine using dual-model architecture (compact evaluator + frontier coder). Iteratively mutates code, scores results against objective benchmark scripts (speed, bundle size, craft score, test pass rate)\u2026",
-        "desc": "Autonomous iterative optimization engine using dual-model architecture (compact evaluator + frontier coder). Iteratively mutates code, scores results against objective benchmark scripts (speed, bundle size, craft score, test pass rate)\u2026"
+        "usecase": "Autonomous iterative optimization engine using dual-model architecture (compact evaluator + frontier coder). Iteratively mutates code, scores results against objective benchmark scripts (speed, bundle size, craft score, test pass rate)…",
+        "desc": "Autonomous iterative optimization engine using dual-model architecture (compact evaluator + frontier coder). Iteratively mutates code, scores results against objective benchmark scripts (speed, bundle size, craft score, test pass rate)…"
       }
     ],
-    "prompt": "Apply /agentpilot: Autonomous iterative optimization engine using dual-model architecture (compact evaluator + frontier coder). Iteratively mutates code, scores results against objective benchmark scripts (speed, bundle size, craft score, test pass rate)\u2026",
+    "prompt": "Apply /agentpilot: Autonomous iterative optimization engine using dual-model architecture (compact evaluator + frontier coder). Iteratively mutates code, scores results against objective benchmark scripts (speed, bundle size, craft score, test pass rate)…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -6912,11 +6912,11 @@
       {
         "name": "plannotator",
         "category": "VAULT-RECOVERED",
-        "usecase": "Reference for using Plannotator (its `plannotator` tool when you have one, otherwise the CLI): plan review, code review, annotating files, URLs, folders, and running local apps, annotating the last assistant message, browsing archived plan\u2026",
-        "desc": "Reference for using Plannotator (its `plannotator` tool when you have one, otherwise the CLI): plan review, code review, annotating files, URLs, folders, and running local apps, annotating the last assistant message, browsing archived plan\u2026"
+        "usecase": "Reference for using Plannotator (its `plannotator` tool when you have one, otherwise the CLI): plan review, code review, annotating files, URLs, folders, and running local apps, annotating the last assistant message, browsing archived plan…",
+        "desc": "Reference for using Plannotator (its `plannotator` tool when you have one, otherwise the CLI): plan review, code review, annotating files, URLs, folders, and running local apps, annotating the last assistant message, browsing archived plan…"
       }
     ],
-    "prompt": "Apply /plannotator: Reference for using Plannotator (its `plannotator` tool when you have one, otherwise the CLI): plan review, code review, annotating files, URLs, folders, and running local apps, annotating the last assistant message, browsing archived plan\u2026",
+    "prompt": "Apply /plannotator: Reference for using Plannotator (its `plannotator` tool when you have one, otherwise the CLI): plan review, code review, annotating files, URLs, folders, and running local apps, annotating the last assistant message, browsing archived plan…",
     "risk_tier": "destructive",
     "approval_required": true
   },
@@ -7035,11 +7035,47 @@
       {
         "name": "unslop",
         "category": "VAULT-RECOVERED",
-        "usecase": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a\u2026",
-        "desc": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a\u2026"
+        "usecase": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a…",
+        "desc": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a…"
       }
     ],
-    "prompt": "Apply /unslop: Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a\u2026",
+    "prompt": "Apply /unslop: Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a…",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "rtk-token-killer",
+    "category": "DEVOPS",
+    "aliases": [
+      "rtk",
+      "token-killer"
+    ],
+    "prompt": "Activate /rtk-token-killer for token compression and CLI output optimization",
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "rtk-token-killer",
+        "usecase": "Compress verbose CLI outputs to save LLM context tokens."
+      }
+    ],
+    "risk_tier": "read-only",
+    "approval_required": false
+  },
+  {
+    "unified_trigger": "rust-disk-space-killer",
+    "category": "DEVOPS",
+    "aliases": [
+      "disk-killer",
+      "rust-clean"
+    ],
+    "prompt": "Activate /rust-disk-space-killer for reclaiming Rust/build disk space safely",
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "rust-disk-space-killer",
+        "usecase": "Reclaim disk space from Rust target/build artifacts safely."
+      }
+    ],
     "risk_tier": "destructive",
     "approval_required": true
   }
