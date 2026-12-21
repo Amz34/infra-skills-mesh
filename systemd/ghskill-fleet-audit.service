@@ -1,0 +1,10 @@
+[Unit]
+Description=ghskill Weekly 155+ GitHub Repo Fleet Governance Audit
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/ghskill fleet-audit --notify
+TimeoutStartSec=120
+StandardOutput=journal
+StandardError=journal

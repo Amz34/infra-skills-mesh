@@ -73,7 +73,9 @@
         "desc": "Agent readable site tool for marketing operations."
       }
     ],
-    "prompt": "Activate /agent for agent-cost-per-task (covers 9 subskills)"
+    "prompt": "Activate /agent for agent-cost-per-task (covers 9 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "android",
@@ -107,7 +109,9 @@
         "desc": "Android apk no gradle tool for software development operations."
       }
     ],
-    "prompt": "Activate /android for android-mobile-qa-artemis (covers 3 subskills)"
+    "prompt": "Activate /android for android-mobile-qa-artemis (covers 3 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "audit",
@@ -166,7 +170,9 @@
         "desc": "Mailbox storage audit tool for email operations."
       }
     ],
-    "prompt": "Activate /audit for attack-surface-self-audit (covers 6 subskills)"
+    "prompt": "Activate /audit for attack-surface-self-audit (covers 6 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "ci",
@@ -187,7 +193,9 @@
         "desc": "Ci lane tool for devops operations."
       }
     ],
-    "prompt": "Activate /ci for ci-lane (covers 1 subskills)"
+    "prompt": "Activate /ci for ci-lane (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "cloud",
@@ -208,7 +216,9 @@
         "desc": "Use when setting up cloud VM backup/DR or Drive OAuth."
       }
     ],
-    "prompt": "Activate /cloud for cloud-vm-backup-dr (covers 1 subskills)"
+    "prompt": "Activate /cloud for cloud-vm-backup-dr (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "cloudflare",
@@ -247,7 +257,9 @@
         "desc": "Use when a local service needs a public HTTPS URL."
       }
     ],
-    "prompt": "Activate /cloudflare for cloudflare-deploy (covers 4 subskills)"
+    "prompt": "Activate /cloudflare for cloudflare-deploy (covers 4 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "cron",
@@ -268,7 +280,9 @@
         "desc": "Use when a cron must wait for an external condition."
       }
     ],
-    "prompt": "Activate /cron for cron-watchdog (covers 1 subskills)"
+    "prompt": "Activate /cron for cron-watchdog (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "cleanup",
@@ -295,7 +309,9 @@
         "desc": "Host disk hygiene tool for devops operations."
       }
     ],
-    "prompt": "Activate /cleanup for dependency-hygiene (covers 2 subskills)"
+    "prompt": "Activate /cleanup for dependency-hygiene (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "deploy",
@@ -316,7 +332,9 @@
         "desc": "Docker deploy ops tool for devops operations."
       }
     ],
-    "prompt": "Activate /deploy for docker-deploy-ops (covers 1 subskills)"
+    "prompt": "Activate /deploy for docker-deploy-ops (covers 1 subskills)",
+    "risk_tier": "destructive",
+    "approval_required": true
   },
   {
     "unified_trigger": "external",
@@ -337,7 +355,9 @@
         "desc": "Use when a server needs alerting that outlives it."
       }
     ],
-    "prompt": "Activate /external for external-uptime-monitoring (covers 1 subskills)"
+    "prompt": "Activate /external for external-uptime-monitoring (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "fail",
@@ -358,7 +378,9 @@
         "desc": "Fail triage tool for devops operations."
       }
     ],
-    "prompt": "Activate /fail for fail-triage (covers 1 subskills)"
+    "prompt": "Activate /fail for fail-triage (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "firewatch",
@@ -379,7 +401,9 @@
         "desc": "Firewatch ops tool for devops operations."
       }
     ],
-    "prompt": "Activate /firewatch for firewatch-ops (covers 1 subskills)"
+    "prompt": "Activate /firewatch for firewatch-ops (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "flow",
@@ -400,7 +424,9 @@
         "desc": "Use when image/video gen should burn free Flow credits."
       }
     ],
-    "prompt": "Activate /flow for flow-credits-image-gen (covers 1 subskills)"
+    "prompt": "Activate /flow for flow-credits-image-gen (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "free",
@@ -419,8 +445,8 @@
       {
         "name": "free-flux-image-api",
         "category": "DEVOPS",
-        "usecase": "Use when any task needs images/photos \u2014 fire fluxgen firs.",
-        "desc": "Use when any task needs images/photos \u2014 fire fluxgen firs"
+        "usecase": "Use when any task needs images/photos — fire fluxgen firs.",
+        "desc": "Use when any task needs images/photos — fire fluxgen firs"
       },
       {
         "name": "free-knowledge-library",
@@ -435,7 +461,9 @@
         "desc": "Use when installing or running FCC free provider proxy."
       }
     ],
-    "prompt": "Activate /free for free-flux-image-api (covers 3 subskills)"
+    "prompt": "Activate /free for free-flux-image-api (covers 3 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "gcp",
@@ -456,7 +484,9 @@
         "desc": "Gcp agent registry mcp bridge tool for devops operations."
       }
     ],
-    "prompt": "Activate /gcp for gcp-agent-registry-mcp-bridge (covers 1 subskills)"
+    "prompt": "Activate /gcp for gcp-agent-registry-mcp-bridge (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "headless",
@@ -483,7 +513,9 @@
         "desc": "Use when a headless VM needs a mic or audio devices."
       }
     ],
-    "prompt": "Activate /headless for headless-browser-automation (covers 2 subskills)"
+    "prompt": "Activate /headless for headless-browser-automation (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "hermes",
@@ -550,7 +582,9 @@
         "desc": "Use when backing up, sizing, or offloading Hermes memory."
       }
     ],
-    "prompt": "Activate /hermes for hermes-cron-delivery-routing (covers 8 subskills)"
+    "prompt": "Activate /hermes for hermes-cron-delivery-routing (covers 8 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "hybrid",
@@ -571,7 +605,9 @@
         "desc": "Use when setting up hybrid compute (Ollama, PII routing)."
       }
     ],
-    "prompt": "Activate /hybrid for hybrid-compute-infra (covers 1 subskills)"
+    "prompt": "Activate /hybrid for hybrid-compute-infra (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "inbound",
@@ -592,7 +628,9 @@
         "desc": "Use when handling untrusted inbound content."
       }
     ],
-    "prompt": "Activate /inbound for inbound-content-guardrails (covers 1 subskills)"
+    "prompt": "Activate /inbound for inbound-content-guardrails (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "infra",
@@ -631,7 +669,9 @@
         "desc": "Infra status dashboard tool for devops operations."
       }
     ],
-    "prompt": "Activate /infra for infra-capability-audit (covers 4 subskills)"
+    "prompt": "Activate /infra for infra-capability-audit (covers 4 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "kanban",
@@ -658,7 +698,9 @@
         "desc": "Kanban worker tool for devops operations."
       }
     ],
-    "prompt": "Activate /kanban for kanban-orchestrator (covers 2 subskills)"
+    "prompt": "Activate /kanban for kanban-orchestrator (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "link",
@@ -679,7 +721,9 @@
         "desc": "Use when judging a suspicious link or domain."
       }
     ],
-    "prompt": "Activate /link for link-safety-triage (covers 1 subskills)"
+    "prompt": "Activate /link for link-safety-triage (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "linux",
@@ -700,7 +744,9 @@
         "desc": "Linux overload recovery tool for devops operations."
       }
     ],
-    "prompt": "Activate /linux for linux-overload-recovery (covers 1 subskills)"
+    "prompt": "Activate /linux for linux-overload-recovery (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "live",
@@ -740,7 +786,9 @@
         "desc": "Live session capture notes tool for productivity operations."
       }
     ],
-    "prompt": "Activate /live for live-session-capture (covers 4 subskills)"
+    "prompt": "Activate /live for live-session-capture (covers 4 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "local",
@@ -761,7 +809,9 @@
         "desc": "Use when running local doc/search/ML/decision lanes."
       }
     ],
-    "prompt": "Activate /local for local-capability-lanes (covers 1 subskills)"
+    "prompt": "Activate /local for local-capability-lanes (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "mcp",
@@ -789,7 +839,9 @@
         "desc": "Mcp server builder tool for autonomous-ai-agents operations."
       }
     ],
-    "prompt": "Activate /mcp for mcp-tool-servers (covers 2 subskills)"
+    "prompt": "Activate /mcp for mcp-tool-servers (covers 2 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "model",
@@ -807,8 +859,8 @@
       {
         "name": "model-tier-selection",
         "category": "DEVOPS",
-        "usecase": "Use when selecting model/tier for a task \u2014 cost gate firs.",
-        "desc": "Use when selecting model/tier for a task \u2014 cost gate firs"
+        "usecase": "Use when selecting model/tier for a task — cost gate firs.",
+        "desc": "Use when selecting model/tier for a task — cost gate firs"
       },
       {
         "name": "model-eval-ops",
@@ -817,7 +869,9 @@
         "desc": "Use when comparing LLM models or running task evals."
       }
     ],
-    "prompt": "Activate /model for model-tier-selection (covers 2 subskills)"
+    "prompt": "Activate /model for model-tier-selection (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "n8n",
@@ -834,8 +888,8 @@
       {
         "name": "n8n-headless-ops",
         "category": "DEVOPS",
-        "usecase": "Use when running n8n headless \u2014 CLI imports, webhooks, au.",
-        "desc": "Use when running n8n headless \u2014 CLI imports, webhooks, au"
+        "usecase": "Use when running n8n headless — CLI imports, webhooks, au.",
+        "desc": "Use when running n8n headless — CLI imports, webhooks, au"
       },
       {
         "name": "n8n-workflow-ops",
@@ -844,7 +898,9 @@
         "desc": "N8n workflow ops tool for devops operations."
       }
     ],
-    "prompt": "Activate /n8n for n8n-headless-ops (covers 2 subskills)"
+    "prompt": "Activate /n8n for n8n-headless-ops (covers 2 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "oci",
@@ -865,7 +921,9 @@
         "desc": "Use when managing OCI Always Free VMs/volumes."
       }
     ],
-    "prompt": "Activate /oci for oci-cloud-vm-ops (covers 1 subskills)"
+    "prompt": "Activate /oci for oci-cloud-vm-ops (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "ops",
@@ -886,7 +944,9 @@
         "desc": "Ops approval gate tool for devops operations."
       }
     ],
-    "prompt": "Activate /ops for ops-approval-gate (covers 1 subskills)"
+    "prompt": "Activate /ops for ops-approval-gate (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "paper",
@@ -907,7 +967,9 @@
         "desc": "Paper trading desk ops tool for devops operations."
       }
     ],
-    "prompt": "Activate /paper for paper-trading-desk-ops (covers 1 subskills)"
+    "prompt": "Activate /paper for paper-trading-desk-ops (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "persistent",
@@ -928,7 +990,9 @@
         "desc": "Persistent browser workflow tool for devops operations."
       }
     ],
-    "prompt": "Activate /persistent for persistent-browser-workflow (covers 1 subskills)"
+    "prompt": "Activate /persistent for persistent-browser-workflow (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "postgres",
@@ -949,7 +1013,9 @@
         "desc": "Postgres lane tool for devops operations."
       }
     ],
-    "prompt": "Activate /postgres for postgres-lane (covers 1 subskills)"
+    "prompt": "Activate /postgres for postgres-lane (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "private",
@@ -970,7 +1036,9 @@
         "desc": "Private web gating tool for devops operations."
       }
     ],
-    "prompt": "Activate /private for private-web-gating (covers 1 subskills)"
+    "prompt": "Activate /private for private-web-gating (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "reverse",
@@ -998,7 +1066,9 @@
         "desc": "Reverse engineer anything tool for top-level operations."
       }
     ],
-    "prompt": "Activate /reverse for reverse-engineering-lane (covers 2 subskills)"
+    "prompt": "Activate /reverse for reverse-engineering-lane (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "rustdesk",
@@ -1019,7 +1089,9 @@
         "desc": "Use when giving a user RustDesk access to a headless VM."
       }
     ],
-    "prompt": "Activate /rustdesk for rustdesk-headless-vm-access (covers 1 subskills)"
+    "prompt": "Activate /rustdesk for rustdesk-headless-vm-access (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "saas",
@@ -1040,7 +1112,9 @@
         "desc": "Saas observability tool for devops operations."
       }
     ],
-    "prompt": "Activate /saas for saas-observability (covers 1 subskills)"
+    "prompt": "Activate /saas for saas-observability (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "sap",
@@ -1061,7 +1135,9 @@
         "desc": "Use when doing SAP integration or SAP-facing client work."
       }
     ],
-    "prompt": "Activate /sap for sap-integration-connectors (covers 1 subskills)"
+    "prompt": "Activate /sap for sap-integration-connectors (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "review",
@@ -1114,7 +1190,9 @@
         "desc": "Contract legal review tool for legal operations."
       }
     ],
-    "prompt": "Activate /review for sdlc-review (covers 5 subskills)"
+    "prompt": "Activate /review for sdlc-review (covers 5 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "secrets",
@@ -1135,7 +1213,9 @@
         "desc": "Use when handling VM secrets - store, rotate, audit leaks"
       }
     ],
-    "prompt": "Activate /secrets for secrets-vault-ops (covers 1 subskills)"
+    "prompt": "Activate /secrets for secrets-vault-ops (covers 1 subskills)",
+    "risk_tier": "destructive",
+    "approval_required": true
   },
   {
     "unified_trigger": "selfqa",
@@ -1156,7 +1236,9 @@
         "desc": "Use when auditing your own QA gates or graders."
       }
     ],
-    "prompt": "Activate /selfqa for selfqa-instrument-calibration (covers 1 subskills)"
+    "prompt": "Activate /selfqa for selfqa-instrument-calibration (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "shopify",
@@ -1191,7 +1273,9 @@
         "desc": "Shopify ad creatives tool for marketing operations."
       }
     ],
-    "prompt": "Activate /shopify for shopify-headless-ops (covers 3 subskills)"
+    "prompt": "Activate /shopify for shopify-headless-ops (covers 3 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "sqlite",
@@ -1212,7 +1296,9 @@
         "desc": "Sqlite db ops tool for devops operations."
       }
     ],
-    "prompt": "Activate /sqlite for sqlite-db-ops (covers 1 subskills)"
+    "prompt": "Activate /sqlite for sqlite-db-ops (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "telegram",
@@ -1252,7 +1338,9 @@
         "desc": "Telegram content bot tool for social-media operations."
       }
     ],
-    "prompt": "Activate /telegram for telegram-bot-ops (covers 4 subskills)"
+    "prompt": "Activate /telegram for telegram-bot-ops (covers 4 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "untrusted",
@@ -1273,7 +1361,9 @@
         "desc": "Use when sandboxing untrusted code or walling lane egress"
       }
     ],
-    "prompt": "Activate /untrusted for untrusted-code-sandbox-lane (covers 1 subskills)"
+    "prompt": "Activate /untrusted for untrusted-code-sandbox-lane (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "uptime",
@@ -1294,7 +1384,9 @@
         "desc": "Uptime monitoring tool for devops operations."
       }
     ],
-    "prompt": "Activate /uptime for uptime-monitoring (covers 1 subskills)"
+    "prompt": "Activate /uptime for uptime-monitoring (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "vm",
@@ -1321,7 +1413,9 @@
         "desc": "Vm infra map tool for devops operations."
       }
     ],
-    "prompt": "Activate /vm for vm-disk-cleanup (covers 2 subskills)"
+    "prompt": "Activate /vm for vm-disk-cleanup (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "web",
@@ -1342,7 +1436,9 @@
         "desc": "Use when auditing a live site: a11y, layout, SEO."
       }
     ],
-    "prompt": "Activate /web for web-site-qa-lane (covers 1 subskills)"
+    "prompt": "Activate /web for web-site-qa-lane (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "airtable",
@@ -1363,7 +1459,9 @@
         "desc": "Airtable REST API via curl. Records CRUD, filters, upsert"
       }
     ],
-    "prompt": "Activate /airtable for airtable (covers 1 subskills)"
+    "prompt": "Activate /airtable for airtable (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "asd",
@@ -1384,7 +1482,9 @@
         "desc": "Asd ste100 writing tool for productivity operations."
       }
     ],
-    "prompt": "Activate /asd for asd-ste100-writing (covers 1 subskills)"
+    "prompt": "Activate /asd for asd-ste100-writing (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "bilingual",
@@ -1405,7 +1505,9 @@
         "desc": "Add a genuine RTL Arabic edition/tab to a client site."
       }
     ],
-    "prompt": "Activate /bilingual for bilingual-rtl-client-site (covers 1 subskills)"
+    "prompt": "Activate /bilingual for bilingual-rtl-client-site (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "bim",
@@ -1426,7 +1528,9 @@
         "desc": "Use when coaching Aamir BIM/Revit lessons & quizzes."
       }
     ],
-    "prompt": "Activate /bim for bim-revit-coach (covers 1 subskills)"
+    "prompt": "Activate /bim for bim-revit-coach (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "box",
@@ -1447,7 +1551,9 @@
         "desc": "Box tool for productivity operations."
       }
     ],
-    "prompt": "Activate /box for box (covers 1 subskills)"
+    "prompt": "Activate /box for box (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "chrome",
@@ -1468,7 +1574,9 @@
         "desc": "Use when producing branded PDFs from HTML via Chrome."
       }
     ],
-    "prompt": "Activate /chrome for chrome-print-pdf-production (covers 1 subskills)"
+    "prompt": "Activate /chrome for chrome-print-pdf-production (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "client",
@@ -1503,7 +1611,9 @@
         "desc": "Client success ops tool for client-success operations."
       }
     ],
-    "prompt": "Activate /client for client-website-delivery (covers 3 subskills)"
+    "prompt": "Activate /client for client-website-delivery (covers 3 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "competitor",
@@ -1537,7 +1647,9 @@
         "desc": "Watch named companies for material news; cited digests."
       }
     ],
-    "prompt": "Activate /competitor for competitor-seo-analysis (covers 3 subskills)"
+    "prompt": "Activate /competitor for competitor-seo-analysis (covers 3 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "document",
@@ -1558,7 +1670,9 @@
         "desc": "Extract cited obligations, deadlines, tasks from document"
       }
     ],
-    "prompt": "Activate /document for document-to-action-items (covers 1 subskills)"
+    "prompt": "Activate /document for document-to-action-items (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "docx",
@@ -1579,7 +1693,9 @@
         "desc": "Create, read, edit, template, and review Word .docx files"
       }
     ],
-    "prompt": "Activate /docx for docx (covers 1 subskills)"
+    "prompt": "Activate /docx for docx (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "google",
@@ -1619,7 +1735,9 @@
         "desc": "Use when generating via Google Flow (gflow CLI/MCP)."
       }
     ],
-    "prompt": "Activate /google for google-forms-builder (covers 4 subskills)"
+    "prompt": "Activate /google for google-forms-builder (covers 4 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "halal",
@@ -1647,7 +1765,9 @@
         "desc": "Halal trade bot tool for trading operations."
       }
     ],
-    "prompt": "Activate /halal for halal-investing-india (covers 2 subskills)"
+    "prompt": "Activate /halal for halal-investing-india (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "job",
@@ -1668,7 +1788,9 @@
         "desc": "Use when generating Aamir job-application packs."
       }
     ],
-    "prompt": "Activate /job for job-application-packs (covers 1 subskills)"
+    "prompt": "Activate /job for job-application-packs (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "latex",
@@ -1689,7 +1811,9 @@
         "desc": "Use when authoring/compiling LaTeX PDFs or syncing Overle"
       }
     ],
-    "prompt": "Activate /latex for latex-overleaf-mcp (covers 1 subskills)"
+    "prompt": "Activate /latex for latex-overleaf-mcp (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "maps",
@@ -1710,7 +1834,9 @@
         "desc": "Geocode, POIs, routes, timezones via OpenStreetMap/OSRM."
       }
     ],
-    "prompt": "Activate /maps for maps (covers 1 subskills)"
+    "prompt": "Activate /maps for maps (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "meeting",
@@ -1731,7 +1857,9 @@
         "desc": "Turn meeting notes into cited decisions, owners, tickets."
       }
     ],
-    "prompt": "Activate /meeting for meeting-action-items (covers 1 subskills)"
+    "prompt": "Activate /meeting for meeting-action-items (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "nano",
@@ -1752,7 +1880,9 @@
         "desc": "Edit text in existing PDFs via natural-language prompts."
       }
     ],
-    "prompt": "Activate /nano for nano-pdf (covers 1 subskills)"
+    "prompt": "Activate /nano for nano-pdf (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "notion",
@@ -1773,7 +1903,9 @@
         "desc": "Notion API + ntn CLI: pages, databases, markdown, Workers"
       }
     ],
-    "prompt": "Activate /notion for notion (covers 1 subskills)"
+    "prompt": "Activate /notion for notion (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "ocr",
@@ -1794,7 +1926,9 @@
         "desc": "Extract text from PDFs/scans (pymupdf, marker-pdf)."
       }
     ],
-    "prompt": "Activate /ocr for ocr-and-documents (covers 1 subskills)"
+    "prompt": "Activate /ocr for ocr-and-documents (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "pdf",
@@ -1815,7 +1949,9 @@
         "desc": "Create, read, merge, fill, and secure PDF files."
       }
     ],
-    "prompt": "Activate /pdf for pdf (covers 1 subskills)"
+    "prompt": "Activate /pdf for pdf (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "powerpoint",
@@ -1836,7 +1972,9 @@
         "desc": "Create, read, edit .pptx decks with python-pptx."
       }
     ],
-    "prompt": "Activate /powerpoint for powerpoint (covers 1 subskills)"
+    "prompt": "Activate /powerpoint for powerpoint (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "product",
@@ -1857,7 +1995,9 @@
         "desc": "Watch product, flight, or listing prices; alert on target"
       }
     ],
-    "prompt": "Activate /product for product-price-monitor (covers 1 subskills)"
+    "prompt": "Activate /product for product-price-monitor (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "remote",
@@ -1878,7 +2018,9 @@
         "desc": "Remote job application pipeline tool for productivity operations."
       }
     ],
-    "prompt": "Activate /remote for remote-job-application-pipeline (covers 1 subskills)"
+    "prompt": "Activate /remote for remote-job-application-pipeline (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "session",
@@ -1899,7 +2041,9 @@
         "desc": "Organize sessions by prompt: find, rename, archive, prune"
       }
     ],
-    "prompt": "Activate /session for session-librarian (covers 1 subskills)"
+    "prompt": "Activate /session for session-librarian (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "sme",
@@ -1920,7 +2064,9 @@
         "desc": "Use when growing an SME/family business's sales pipeline."
       }
     ],
-    "prompt": "Activate /sme for sme-growth-advisory (covers 1 subskills)"
+    "prompt": "Activate /sme for sme-growth-advisory (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "teams",
@@ -1941,7 +2087,9 @@
         "desc": "Teams meeting pipeline tool for productivity operations."
       }
     ],
-    "prompt": "Activate /teams for teams-meeting-pipeline (covers 1 subskills)"
+    "prompt": "Activate /teams for teams-meeting-pipeline (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "thinking",
@@ -1962,7 +2110,9 @@
         "desc": "Use when a voice ramble lands before any build."
       }
     ],
-    "prompt": "Activate /thinking for thinking-out-loud (covers 1 subskills)"
+    "prompt": "Activate /thinking for thinking-out-loud (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "wordpress",
@@ -1983,7 +2133,9 @@
         "desc": "Use when auditing/fixing client WordPress sites."
       }
     ],
-    "prompt": "Activate /wordpress for wordpress-client-audit (covers 1 subskills)"
+    "prompt": "Activate /wordpress for wordpress-client-audit (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "xlsx",
@@ -2004,7 +2156,9 @@
         "desc": "Create, read, edit Excel .xlsx workbooks and CSVs."
       }
     ],
-    "prompt": "Activate /xlsx for xlsx (covers 1 subskills)"
+    "prompt": "Activate /xlsx for xlsx (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "zoom",
@@ -2025,7 +2179,9 @@
         "desc": "Zoom recording transcript tool for productivity operations."
       }
     ],
-    "prompt": "Activate /zoom for zoom-recording-transcript (covers 1 subskills)"
+    "prompt": "Activate /zoom for zoom-recording-transcript (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "code",
@@ -2053,7 +2209,9 @@
         "desc": "Delegate coding to OpenAI Codex CLI (features, PRs)."
       }
     ],
-    "prompt": "Activate /code for codebase-inspection (covers 2 subskills)"
+    "prompt": "Activate /code for codebase-inspection (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "commit",
@@ -2074,7 +2232,9 @@
         "desc": "Use when tracing why a line, function or file exists befo"
       }
     ],
-    "prompt": "Activate /commit for commit-archaeologist (covers 1 subskills)"
+    "prompt": "Activate /commit for commit-archaeologist (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "dependency",
@@ -2095,7 +2255,9 @@
         "desc": "Use when auditing a dependency manifest (requirements.txt"
       }
     ],
-    "prompt": "Activate /dependency for dependency-doctor (covers 1 subskills)"
+    "prompt": "Activate /dependency for dependency-doctor (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "dogfood",
@@ -2116,7 +2278,9 @@
         "desc": "Exploratory QA of web apps: find bugs, evidence, reports."
       }
     ],
-    "prompt": "Activate /dogfood for dogfood (covers 1 subskills)"
+    "prompt": "Activate /dogfood for dogfood (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "github",
@@ -2186,7 +2350,9 @@
         "desc": "Clone/create/fork repos; manage remotes, releases."
       }
     ],
-    "prompt": "Activate /github for github (covers 9 subskills)"
+    "prompt": "Activate /github for github (covers 9 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "inspecting",
@@ -2207,7 +2373,9 @@
         "desc": "Read the live Hermes desktop DOM/CSS over CDP."
       }
     ],
-    "prompt": "Activate /inspecting for inspecting-hermes-desktop-dom (covers 1 subskills)"
+    "prompt": "Activate /inspecting for inspecting-hermes-desktop-dom (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "javascript",
@@ -2228,7 +2396,9 @@
         "desc": "Javascript typescript lane tool for software development operations."
       }
     ],
-    "prompt": "Activate /javascript for javascript-typescript-lane (covers 1 subskills)"
+    "prompt": "Activate /javascript for javascript-typescript-lane (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "mobile",
@@ -2249,7 +2419,9 @@
         "desc": "Mobile app lane tool for software development operations."
       }
     ],
-    "prompt": "Activate /mobile for mobile-app-lane (covers 1 subskills)"
+    "prompt": "Activate /mobile for mobile-app-lane (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "debug",
@@ -2276,7 +2448,9 @@
         "desc": "Debug Python: pdb REPL + debugpy remote (DAP)."
       }
     ],
-    "prompt": "Activate /debug for node-inspect-debugger (covers 2 subskills)"
+    "prompt": "Activate /debug for node-inspect-debugger (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "nodejs",
@@ -2297,7 +2471,9 @@
         "desc": "Nodejs service lane tool for software development operations."
       }
     ],
-    "prompt": "Activate /nodejs for nodejs-service-lane (covers 1 subskills)"
+    "prompt": "Activate /nodejs for nodejs-service-lane (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "plan",
@@ -2318,7 +2494,9 @@
         "desc": "Write a markdown plan to .hermes/plans/; no execution."
       }
     ],
-    "prompt": "Activate /plan for plan (covers 1 subskills)"
+    "prompt": "Activate /plan for plan (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "qa",
@@ -2344,7 +2522,9 @@
         "desc": "Qa harness audit tool for software development operations."
       }
     ],
-    "prompt": "Activate /qa for qa-harness-audit (covers 1 subskills)"
+    "prompt": "Activate /qa for qa-harness-audit (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "repo2prompt",
@@ -2365,7 +2545,9 @@
         "desc": "Reverse a repo/site into a build brief privately, offline"
       }
     ],
-    "prompt": "Activate /repo2prompt for repo2prompt-local (covers 1 subskills)"
+    "prompt": "Activate /repo2prompt for repo2prompt-local (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "scope",
@@ -2386,7 +2568,9 @@
         "desc": "Use when a diff outgrew its stated intent."
       }
     ],
-    "prompt": "Activate /scope for scope-creep-detector (covers 1 subskills)"
+    "prompt": "Activate /scope for scope-creep-detector (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "simplify",
@@ -2407,7 +2591,9 @@
         "desc": "Parallel 4-agent cleanup of recent code changes."
       }
     ],
-    "prompt": "Activate /simplify for simplify-code (covers 1 subskills)"
+    "prompt": "Activate /simplify for simplify-code (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "spike",
@@ -2428,7 +2614,9 @@
         "desc": "Throwaway experiments to validate an idea before build."
       }
     ],
-    "prompt": "Activate /spike for spike (covers 1 subskills)"
+    "prompt": "Activate /spike for spike (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "system",
@@ -2455,7 +2643,9 @@
         "desc": "4-phase root cause debugging: understand bugs before fixi"
       }
     ],
-    "prompt": "Activate /system for system-one-decision-gate (covers 2 subskills)"
+    "prompt": "Activate /system for system-one-decision-gate (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "test",
@@ -2476,7 +2666,9 @@
         "desc": "TDD: enforce RED-GREEN-REFACTOR, tests before code."
       }
     ],
-    "prompt": "Activate /test for test-driven-development (covers 1 subskills)"
+    "prompt": "Activate /test for test-driven-development (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "typesafe",
@@ -2497,7 +2689,9 @@
         "desc": "Use when a task needs typed, calibrated decisions."
       }
     ],
-    "prompt": "Activate /typesafe for typesafe-decisions (covers 1 subskills)"
+    "prompt": "Activate /typesafe for typesafe-decisions (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "verify",
@@ -2529,7 +2723,9 @@
         "desc": "Verification first tool for software development operations."
       }
     ],
-    "prompt": "Activate /verify for verification-before-completion (covers 2 subskills)"
+    "prompt": "Activate /verify for verification-before-completion (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "architecture",
@@ -2550,7 +2746,9 @@
         "desc": "Dark-themed SVG architecture/cloud/infra diagrams as HTML"
       }
     ],
-    "prompt": "Activate /architecture for architecture-diagram (covers 1 subskills)"
+    "prompt": "Activate /architecture for architecture-diagram (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "ascii",
@@ -2571,7 +2769,9 @@
         "desc": "ASCII art: pyfiglet, cowsay, boxes, image-to-ascii."
       }
     ],
-    "prompt": "Activate /ascii for ascii-art (covers 1 subskills)"
+    "prompt": "Activate /ascii for ascii-art (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "video",
@@ -2584,8 +2784,14 @@
     "aliases": [
       "video"
     ],
-    "subskill_count": 6,
+    "subskill_count": 7,
     "subskills": [
+      {
+        "name": "video-gen-router",
+        "category": "MEDIA",
+        "usecase": "Unified video-gen MCP & CLI (/home/ubuntu/.local/bin/video-gen): free-first routing (hf_free -> gflow -> veo_vertex -> local_motion) with async @AzGem_Bot MP4 delivery.",
+        "desc": "Unified video-gen MCP & CLI: free-first routing across HF ZeroGPU, Google Flow Pro, Vertex Veo 3, and local motion fallback with async TG delivery."
+      },
       {
         "name": "audi-video",
         "category": "CREATIVE",
@@ -2623,7 +2829,9 @@
         "desc": "Use when making product demo videos from real app UI + VO"
       }
     ],
-    "prompt": "Activate /video for audi-video (covers 6 subskills)"
+    "prompt": "Activate /video for audi-video (covers 6 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "baoyu",
@@ -2644,7 +2852,9 @@
         "desc": "Baoyu infographic tool for creative operations."
       }
     ],
-    "prompt": "Activate /baoyu for baoyu-infographic (covers 1 subskills)"
+    "prompt": "Activate /baoyu for baoyu-infographic (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "claude",
@@ -2672,7 +2882,9 @@
         "desc": "Delegate coding to Claude Code CLI (features, PRs)."
       }
     ],
-    "prompt": "Activate /claude for claude-design (covers 2 subskills)"
+    "prompt": "Activate /claude for claude-design (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "comfyui",
@@ -2693,7 +2905,9 @@
         "desc": "Comfyui tool for creative operations."
       }
     ],
-    "prompt": "Activate /comfyui for comfyui (covers 1 subskills)"
+    "prompt": "Activate /comfyui for comfyui (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "design",
@@ -2720,7 +2934,9 @@
         "desc": "Design md tool for creative operations."
       }
     ],
-    "prompt": "Activate /design for design-intelligence (covers 2 subskills)"
+    "prompt": "Activate /design for design-intelligence (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "excalidraw",
@@ -2741,7 +2957,9 @@
         "desc": "Hand-drawn Excalidraw JSON diagrams (arch, flow, seq)."
       }
     ],
-    "prompt": "Activate /excalidraw for excalidraw (covers 1 subskills)"
+    "prompt": "Activate /excalidraw for excalidraw (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "first",
@@ -2762,7 +2980,9 @@
         "desc": "Use when checking whether a client-facing draft survives"
       }
     ],
-    "prompt": "Activate /first for first-reader (covers 1 subskills)"
+    "prompt": "Activate /first for first-reader (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "frontend",
@@ -2783,7 +3003,9 @@
         "desc": "Use when designing a client-facing page or UI."
       }
     ],
-    "prompt": "Activate /frontend for frontend-design (covers 1 subskills)"
+    "prompt": "Activate /frontend for frontend-design (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "humanizer",
@@ -2804,7 +3026,9 @@
         "desc": "Humanize text: strip AI-isms and add real voice."
       }
     ],
-    "prompt": "Activate /humanizer for humanizer (covers 1 subskills)"
+    "prompt": "Activate /humanizer for humanizer (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "napkin",
@@ -2825,7 +3049,9 @@
         "desc": "Napkin visual api tool for creative operations."
       }
     ],
-    "prompt": "Activate /napkin for napkin-visual-api (covers 1 subskills)"
+    "prompt": "Activate /napkin for napkin-visual-api (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "p5js",
@@ -2846,7 +3072,9 @@
         "desc": "P5js tool for creative operations."
       }
     ],
-    "prompt": "Activate /p5js for p5js (covers 1 subskills)"
+    "prompt": "Activate /p5js for p5js (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "popular",
@@ -2867,7 +3095,9 @@
         "desc": "54 real design systems (Stripe, Linear, Vercel) as HTML/C"
       }
     ],
-    "prompt": "Activate /popular for popular-web-designs (covers 1 subskills)"
+    "prompt": "Activate /popular for popular-web-designs (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "pretext",
@@ -2888,7 +3118,9 @@
         "desc": "Pretext tool for creative operations."
       }
     ],
-    "prompt": "Activate /pretext for pretext (covers 1 subskills)"
+    "prompt": "Activate /pretext for pretext (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "sketch",
@@ -2909,7 +3141,9 @@
         "desc": "Throwaway HTML mockups: 2-3 design variants to compare."
       }
     ],
-    "prompt": "Activate /sketch for sketch (covers 1 subskills)"
+    "prompt": "Activate /sketch for sketch (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "songwriting",
@@ -2930,7 +3164,9 @@
         "desc": "Songwriting and ai music tool for creative operations."
       }
     ],
-    "prompt": "Activate /songwriting for songwriting-and-ai-music (covers 1 subskills)"
+    "prompt": "Activate /songwriting for songwriting-and-ai-music (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "static",
@@ -2951,7 +3187,9 @@
         "desc": "Static site publishing tool for creative operations."
       }
     ],
-    "prompt": "Activate /static for static-site-publishing (covers 1 subskills)"
+    "prompt": "Activate /static for static-site-publishing (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "touchdesigner",
@@ -2972,7 +3210,9 @@
         "desc": "Touchdesigner mcp tool for creative operations."
       }
     ],
-    "prompt": "Activate /touchdesigner for touchdesigner-mcp (covers 1 subskills)"
+    "prompt": "Activate /touchdesigner for touchdesigner-mcp (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "ui",
@@ -2993,7 +3233,9 @@
         "desc": "Use when a UI needs beam/orb/gooey/metal/image FX."
       }
     ],
-    "prompt": "Activate /ui for ui-effect-libraries (covers 1 subskills)"
+    "prompt": "Activate /ui for ui-effect-libraries (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "visual",
@@ -3014,7 +3256,9 @@
         "desc": "Visual design critic tool for creative operations."
       }
     ],
-    "prompt": "Activate /visual for visual-design-critic (covers 1 subskills)"
+    "prompt": "Activate /visual for visual-design-critic (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "app",
@@ -3035,7 +3279,9 @@
         "desc": "Use when judging if an app is safe or replicable."
       }
     ],
-    "prompt": "Activate /app for app-safety-evaluation (covers 1 subskills)"
+    "prompt": "Activate /app for app-safety-evaluation (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "article",
@@ -3056,7 +3302,9 @@
         "desc": "Article analysis tool for research operations."
       }
     ],
-    "prompt": "Activate /article for article-analysis (covers 1 subskills)"
+    "prompt": "Activate /article for article-analysis (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "arxiv",
@@ -3077,7 +3325,9 @@
         "desc": "Search arXiv papers by keyword, author, category, or ID."
       }
     ],
-    "prompt": "Activate /arxiv for arxiv (covers 1 subskills)"
+    "prompt": "Activate /arxiv for arxiv (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "blogwatcher",
@@ -3098,7 +3348,9 @@
         "desc": "Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool"
       }
     ],
-    "prompt": "Activate /blogwatcher for blogwatcher (covers 1 subskills)"
+    "prompt": "Activate /blogwatcher for blogwatcher (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "grounded",
@@ -3119,7 +3371,9 @@
         "desc": "Ground answers and documents in cited, verifiable sources"
       }
     ],
-    "prompt": "Activate /grounded for grounded-citations (covers 1 subskills)"
+    "prompt": "Activate /grounded for grounded-citations (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "ksa",
@@ -3140,7 +3394,9 @@
         "desc": "Ksa tender radar tool for research operations."
       }
     ],
-    "prompt": "Activate /ksa for ksa-tender-radar (covers 1 subskills)"
+    "prompt": "Activate /ksa for ksa-tender-radar (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "lim",
@@ -3161,7 +3417,9 @@
         "desc": "Lim wiki tool for research operations."
       }
     ],
-    "prompt": "Activate /lim for lim-wiki (covers 1 subskills)"
+    "prompt": "Activate /lim for lim-wiki (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "open",
@@ -3189,7 +3447,9 @@
         "desc": "Use when publishing a project to GitHub as a public repo."
       }
     ],
-    "prompt": "Activate /open for open-research-access (covers 2 subskills)"
+    "prompt": "Activate /open for open-research-access (covers 2 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "polymarket",
@@ -3210,7 +3470,9 @@
         "desc": "Polymarket tool for research operations."
       }
     ],
-    "prompt": "Activate /polymarket for polymarket (covers 1 subskills)"
+    "prompt": "Activate /polymarket for polymarket (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "research",
@@ -3231,7 +3493,9 @@
         "desc": "Research paper writing tool for research operations."
       }
     ],
-    "prompt": "Activate /research for research-paper-writing (covers 1 subskills)"
+    "prompt": "Activate /research for research-paper-writing (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "searxng",
@@ -3252,7 +3516,9 @@
         "desc": "Use when a task needs unmetered web search here."
       }
     ],
-    "prompt": "Activate /searxng for searxng-search-lane (covers 1 subskills)"
+    "prompt": "Activate /searxng for searxng-search-lane (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "tech",
@@ -3273,7 +3539,9 @@
         "desc": "Use when Aamir shares an AI/tech post: infra-fit verdict."
       }
     ],
-    "prompt": "Activate /tech for tech-adoption-analysis (covers 1 subskills)"
+    "prompt": "Activate /tech for tech-adoption-analysis (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "scraper",
@@ -3298,7 +3566,9 @@
         "desc": "Use when Monitor X and tell me when it changes\\\"."
       }
     ],
-    "prompt": "Activate /scraper for tiered-scraper-pipeline (covers 1 subskills)"
+    "prompt": "Activate /scraper for tiered-scraper-pipeline (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "agy",
@@ -3319,7 +3589,9 @@
         "desc": "Agy vertex lane tool for autonomous-ai-agents operations."
       }
     ],
-    "prompt": "Activate /agy for agy-vertex-lane (covers 1 subskills)"
+    "prompt": "Activate /agy for agy-vertex-lane (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "ai",
@@ -3340,7 +3612,9 @@
         "desc": "Ai tool adoption tool for autonomous-ai-agents operations."
       }
     ],
-    "prompt": "Activate /ai for ai-tool-adoption (covers 1 subskills)"
+    "prompt": "Activate /ai for ai-tool-adoption (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "bot",
@@ -3361,7 +3635,9 @@
         "desc": "Bot architect tool for autonomous-ai-agents operations."
       }
     ],
-    "prompt": "Activate /bot for bot-architect (covers 1 subskills)"
+    "prompt": "Activate /bot for bot-architect (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "caveman",
@@ -3382,7 +3658,9 @@
         "desc": "Use when reviewing a Caveman learn report."
       }
     ],
-    "prompt": "Activate /caveman for caveman-learn (covers 1 subskills)"
+    "prompt": "Activate /caveman for caveman-learn (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "computer",
@@ -3403,7 +3681,9 @@
         "desc": "Drive the desktop in the background without stealing focu"
       }
     ],
-    "prompt": "Activate /computer for computer-use (covers 1 subskills)"
+    "prompt": "Activate /computer for computer-use (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "delegate",
@@ -3424,7 +3704,9 @@
         "desc": "Delegate coding cli tool for autonomous-ai-agents operations."
       }
     ],
-    "prompt": "Activate /delegate for delegate-coding-cli (covers 1 subskills)"
+    "prompt": "Activate /delegate for delegate-coding-cli (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "merge",
@@ -3445,7 +3727,9 @@
         "desc": "Neutral third-party resolution of agent merge conflicts."
       }
     ],
-    "prompt": "Activate /merge for merge-reconciler (covers 1 subskills)"
+    "prompt": "Activate /merge for merge-reconciler (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "monitor",
@@ -3466,7 +3750,9 @@
         "desc": "Monitor cron lane tool for autonomous-ai-agents operations."
       }
     ],
-    "prompt": "Activate /monitor for monitor-cron-lane (covers 1 subskills)"
+    "prompt": "Activate /monitor for monitor-cron-lane (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "opencode",
@@ -3487,7 +3773,9 @@
         "desc": "Delegate coding to OpenCode CLI (features, PR review)."
       }
     ],
-    "prompt": "Activate /opencode for opencode (covers 1 subskills)"
+    "prompt": "Activate /opencode for opencode (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "subagent",
@@ -3512,7 +3800,9 @@
         "desc": "Use when running plan tasks via subagents."
       }
     ],
-    "prompt": "Activate /subagent for subagent-driven-development (covers 1 subskills)"
+    "prompt": "Activate /subagent for subagent-driven-development (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "api",
@@ -3533,7 +3823,9 @@
         "desc": "Api balance monitoring tool for mlops operations."
       }
     ],
-    "prompt": "Activate /api for api-balance-monitoring (covers 1 subskills)"
+    "prompt": "Activate /api for api-balance-monitoring (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "audiocraft",
@@ -3554,7 +3846,9 @@
         "desc": "Audiocraft tool for mlops operations."
       }
     ],
-    "prompt": "Activate /audiocraft for audiocraft (covers 1 subskills)"
+    "prompt": "Activate /audiocraft for audiocraft (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "eval",
@@ -3575,7 +3869,9 @@
         "desc": "Evaluating llms harness tool for mlops operations."
       }
     ],
-    "prompt": "Activate /eval for evaluating-llms-harness (covers 1 subskills)"
+    "prompt": "Activate /eval for evaluating-llms-harness (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "huggingface",
@@ -3596,7 +3892,9 @@
         "desc": "Huggingface hub tool for mlops operations."
       }
     ],
-    "prompt": "Activate /huggingface for huggingface-hub (covers 1 subskills)"
+    "prompt": "Activate /huggingface for huggingface-hub (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "jev",
@@ -3617,7 +3915,9 @@
         "desc": "Jev cli ops tool for mlops operations."
       }
     ],
-    "prompt": "Activate /jev for jev-cli-ops (covers 1 subskills)"
+    "prompt": "Activate /jev for jev-cli-ops (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "llama",
@@ -3638,7 +3938,9 @@
         "desc": "Llama cpp tool for mlops operations."
       }
     ],
-    "prompt": "Activate /llama for llama-cpp (covers 1 subskills)"
+    "prompt": "Activate /llama for llama-cpp (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "llm",
@@ -3659,7 +3961,9 @@
         "desc": "Llm eval harness tool for mlops operations."
       }
     ],
-    "prompt": "Activate /llm for llm-eval-harness (covers 1 subskills)"
+    "prompt": "Activate /llm for llm-eval-harness (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "lm",
@@ -3680,7 +3984,9 @@
         "desc": "Lm evaluation harness tool for mlops operations."
       }
     ],
-    "prompt": "Activate /lm for lm-evaluation-harness (covers 1 subskills)"
+    "prompt": "Activate /lm for lm-evaluation-harness (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "multi",
@@ -3701,7 +4007,9 @@
         "desc": "Multi agent pipelines tool for mlops operations."
       }
     ],
-    "prompt": "Activate /multi for multi-agent-pipelines (covers 1 subskills)"
+    "prompt": "Activate /multi for multi-agent-pipelines (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "openviking",
@@ -3722,7 +4030,9 @@
         "desc": "Openviking context ops tool for mlops operations."
       }
     ],
-    "prompt": "Activate /openviking for openviking-context-ops (covers 1 subskills)"
+    "prompt": "Activate /openviking for openviking-context-ops (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "rag",
@@ -3743,7 +4053,9 @@
         "desc": "Rag vector search tool for mlops operations."
       }
     ],
-    "prompt": "Activate /rag for rag-vector-search (covers 1 subskills)"
+    "prompt": "Activate /rag for rag-vector-search (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "segment",
@@ -3764,7 +4076,9 @@
         "desc": "Segment anything tool for mlops operations."
       }
     ],
-    "prompt": "Activate /segment for segment-anything (covers 1 subskills)"
+    "prompt": "Activate /segment for segment-anything (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "serving",
@@ -3785,7 +4099,9 @@
         "desc": "Serving llms vllm tool for mlops operations."
       }
     ],
-    "prompt": "Activate /serving for serving-llms-vllm (covers 1 subskills)"
+    "prompt": "Activate /serving for serving-llms-vllm (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "vllm",
@@ -3806,7 +4122,9 @@
         "desc": "Vllm tool for mlops operations."
       }
     ],
-    "prompt": "Activate /vllm for vllm (covers 1 subskills)"
+    "prompt": "Activate /vllm for vllm (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "weights",
@@ -3827,7 +4145,9 @@
         "desc": "Weights and biases tool for mlops operations."
       }
     ],
-    "prompt": "Activate /weights for weights-and-biases (covers 1 subskills)"
+    "prompt": "Activate /weights for weights-and-biases (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "awesome",
@@ -3848,7 +4168,9 @@
         "desc": "Use when building a curated awesome-list repo."
       }
     ],
-    "prompt": "Activate /awesome for awesome-list-generation (covers 1 subskills)"
+    "prompt": "Activate /awesome for awesome-list-generation (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "cold",
@@ -3876,7 +4198,9 @@
         "desc": "Use when running cold-email waves or triaging replies."
       }
     ],
-    "prompt": "Activate /cold for cold-email-tone-matrix (covers 2 subskills)"
+    "prompt": "Activate /cold for cold-email-tone-matrix (covers 2 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "content",
@@ -3893,11 +4217,13 @@
       {
         "name": "content-integrity-guardrail",
         "category": "GTM",
-        "usecase": "Use when shipping content claims \u2014 enforce proof tags.",
-        "desc": "Use when shipping content claims \u2014 enforce proof tags."
+        "usecase": "Use when shipping content claims — enforce proof tags.",
+        "desc": "Use when shipping content claims — enforce proof tags."
       }
     ],
-    "prompt": "Activate /content for content-integrity-guardrail (covers 1 subskills)"
+    "prompt": "Activate /content for content-integrity-guardrail (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "discovery",
@@ -3918,7 +4244,9 @@
         "desc": "Use when preparing discovery calls and questions."
       }
     ],
-    "prompt": "Activate /discovery for discovery-call-prep (covers 1 subskills)"
+    "prompt": "Activate /discovery for discovery-call-prep (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "domain",
@@ -3939,7 +4267,9 @@
         "desc": "Use when buying or reselling domain names (flips)."
       }
     ],
-    "prompt": "Activate /domain for domain-flip-ops (covers 1 subskills)"
+    "prompt": "Activate /domain for domain-flip-ops (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "etimad",
@@ -3960,7 +4290,9 @@
         "desc": "Etimad tender board refresh tool for gtm operations."
       }
     ],
-    "prompt": "Activate /etimad for etimad-tender-board-refresh (covers 1 subskills)"
+    "prompt": "Activate /etimad for etimad-tender-board-refresh (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "exec",
@@ -3981,7 +4313,9 @@
         "desc": "Use when continuing Aamir's exec-search company build."
       }
     ],
-    "prompt": "Activate /exec for exec-search-company-ops (covers 1 subskills)"
+    "prompt": "Activate /exec for exec-search-company-ops (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "gtm",
@@ -4002,7 +4336,9 @@
         "desc": "Use when running an end-to-end GTM outreach loop."
       }
     ],
-    "prompt": "Activate /gtm for gtm-signal-outreach (covers 1 subskills)"
+    "prompt": "Activate /gtm for gtm-signal-outreach (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "leads",
@@ -4023,7 +4359,9 @@
         "desc": "Use when ranking leads or finding warm intro paths."
       }
     ],
-    "prompt": "Activate /leads for lead-signal-scoring (covers 1 subskills)"
+    "prompt": "Activate /leads for lead-signal-scoring (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "linkedin",
@@ -4057,7 +4395,9 @@
         "desc": "Linkedin campaigns tool for outreach operations."
       }
     ],
-    "prompt": "Activate /linkedin for linkedin-api-posting (covers 3 subskills)"
+    "prompt": "Activate /linkedin for linkedin-api-posting (covers 3 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "monetization",
@@ -4067,18 +4407,30 @@
       "GTM"
     ],
     "aliases": [
-      "monetization"
+      "monetization",
+      "offer",
+      "loom",
+      "playbook",
+      "pricing"
     ],
-    "subskill_count": 1,
+    "subskill_count": 2,
     "subskills": [
+      {
+        "name": "ai-monetization-playbook",
+        "category": "GTM",
+        "usecase": "Use when hunting AI opportunities, offers, Loom-hack audits, or sprints.",
+        "desc": "Use when hunting AI opportunities, offers, Loom-hack audits, or sprints."
+      },
       {
         "name": "monetization-offer-gating",
         "category": "GTM",
-        "usecase": "Use when pricing/selling a capability \u2014 gate each offer.",
-        "desc": "Use when pricing/selling a capability \u2014 gate each offer."
+        "usecase": "Use when pricing/selling a capability — gate each offer.",
+        "desc": "Use when pricing/selling a capability — gate each offer."
       }
     ],
-    "prompt": "Activate /monetization for monetization-offer-gating (covers 1 subskills)"
+    "prompt": "Activate /monetization for ai-monetization-playbook (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "voice",
@@ -4106,7 +4458,9 @@
         "desc": "Use when building AI voice assistants with cloned voices."
       }
     ],
-    "prompt": "Activate /voice for voice-profile-extraction (covers 2 subskills)"
+    "prompt": "Activate /voice for voice-profile-extraction (covers 2 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "gif",
@@ -4127,7 +4481,9 @@
         "desc": "Search/download GIFs from Tenor via curl + jq."
       }
     ],
-    "prompt": "Activate /gif for gif-search (covers 1 subskills)"
+    "prompt": "Activate /gif for gif-search (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "songsee",
@@ -4148,7 +4504,9 @@
         "desc": "Songsee tool for media operations."
       }
     ],
-    "prompt": "Activate /songsee for songsee (covers 1 subskills)"
+    "prompt": "Activate /songsee for songsee (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "youtube",
@@ -4169,7 +4527,9 @@
         "desc": "YouTube transcripts to summaries, threads, blogs."
       }
     ],
-    "prompt": "Activate /youtube for youtube-content (covers 1 subskills)"
+    "prompt": "Activate /youtube for youtube-content (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "dreamworkhq",
@@ -4190,7 +4550,9 @@
         "desc": "Dreamworkhq mcp ops tool for outreach operations."
       }
     ],
-    "prompt": "Activate /dreamworkhq for dreamworkhq-mcp-ops (covers 1 subskills)"
+    "prompt": "Activate /dreamworkhq for dreamworkhq-mcp-ops (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "invertio",
@@ -4223,7 +4585,9 @@
         "desc": "Invertio video production tool for outreach operations."
       }
     ],
-    "prompt": "Activate /invertio for invertio-content-production (covers 3 subskills)"
+    "prompt": "Activate /invertio for invertio-content-production (covers 3 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "outreach",
@@ -4244,7 +4608,9 @@
         "desc": "Outreach service tool for outreach operations."
       }
     ],
-    "prompt": "Activate /outreach for outreach-service (covers 1 subskills)"
+    "prompt": "Activate /outreach for outreach-service (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "prospect",
@@ -4265,7 +4631,9 @@
         "desc": "Prospect outreach packs tool for outreach operations."
       }
     ],
-    "prompt": "Activate /prospect for prospect-outreach-packs (covers 1 subskills)"
+    "prompt": "Activate /prospect for prospect-outreach-packs (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "whatsapp",
@@ -4292,7 +4660,9 @@
         "desc": "Whatsapp voice digest agent tool for outreach operations."
       }
     ],
-    "prompt": "Activate /whatsapp for whatsapp-campaigns (covers 2 subskills)"
+    "prompt": "Activate /whatsapp for whatsapp-campaigns (covers 2 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "x",
@@ -4313,7 +4683,9 @@
         "desc": "X twitter campaigns tool for outreach operations."
       }
     ],
-    "prompt": "Activate /x for x-twitter-campaigns (covers 1 subskills)"
+    "prompt": "Activate /x for x-twitter-campaigns (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "email",
@@ -4340,7 +4712,9 @@
         "desc": "Email lookup tool for email operations."
       }
     ],
-    "prompt": "Activate /email for email-inbox-triage (covers 2 subskills)"
+    "prompt": "Activate /email for email-inbox-triage (covers 2 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "gmail",
@@ -4361,7 +4735,9 @@
         "desc": "Use when Gmail/Google account is near full. Audit+purge."
       }
     ],
-    "prompt": "Activate /gmail for gmail-quota-recovery (covers 1 subskills)"
+    "prompt": "Activate /gmail for gmail-quota-recovery (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "himalaya",
@@ -4382,7 +4758,9 @@
         "desc": "Himalaya CLI: IMAP/SMTP email from terminal."
       }
     ],
-    "prompt": "Activate /himalaya for himalaya (covers 1 subskills)"
+    "prompt": "Activate /himalaya for himalaya (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "craft",
@@ -4403,7 +4781,9 @@
         "desc": "Craft anything tool for top-level operations."
       }
     ],
-    "prompt": "Activate /craft for craft-anything (covers 1 subskills)"
+    "prompt": "Activate /craft for craft-anything (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "graphify",
@@ -4424,7 +4804,9 @@
         "desc": "Graphify tool for top-level operations."
       }
     ],
-    "prompt": "Activate /graphify for graphify (covers 1 subskills)"
+    "prompt": "Activate /graphify for graphify (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "remotework",
@@ -4445,7 +4827,9 @@
         "desc": "Remotework operator tool for top-level operations."
       }
     ],
-    "prompt": "Activate /remotework for remotework-operator (covers 1 subskills)"
+    "prompt": "Activate /remotework for remotework-operator (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "yuanbao",
@@ -4466,7 +4850,9 @@
         "desc": "Yuanbao tool for top-level operations."
       }
     ],
-    "prompt": "Activate /yuanbao for yuanbao (covers 1 subskills)"
+    "prompt": "Activate /yuanbao for yuanbao (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "amadora",
@@ -4487,7 +4873,9 @@
         "desc": "Amadora ai visibility tool for marketing operations."
       }
     ],
-    "prompt": "Activate /amadora for amadora-ai-visibility (covers 1 subskills)"
+    "prompt": "Activate /amadora for amadora-ai-visibility (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "brand",
@@ -4508,7 +4896,9 @@
         "desc": "Brand system tool for marketing operations."
       }
     ],
-    "prompt": "Activate /brand for brand-system (covers 1 subskills)"
+    "prompt": "Activate /brand for brand-system (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "seo",
@@ -4529,7 +4919,9 @@
         "desc": "Seo content strategy tool for marketing operations."
       }
     ],
-    "prompt": "Activate /seo for seo-content-strategy (covers 1 subskills)"
+    "prompt": "Activate /seo for seo-content-strategy (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "apple",
@@ -4556,7 +4948,9 @@
         "desc": "Apple reminders tool for apple operations."
       }
     ],
-    "prompt": "Activate /apple for apple-notes (covers 2 subskills)"
+    "prompt": "Activate /apple for apple-notes (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "findmy",
@@ -4577,7 +4971,9 @@
         "desc": "Findmy tool for apple operations."
       }
     ],
-    "prompt": "Activate /findmy for findmy (covers 1 subskills)"
+    "prompt": "Activate /findmy for findmy (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "imessage",
@@ -4598,7 +4994,9 @@
         "desc": "Imessage tool for apple operations."
       }
     ],
-    "prompt": "Activate /imessage for imessage (covers 1 subskills)"
+    "prompt": "Activate /imessage for imessage (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "agency",
@@ -4619,7 +5017,9 @@
         "desc": "Agency brain tool for note-taking operations."
       }
     ],
-    "prompt": "Activate /agency for agency-brain (covers 1 subskills)"
+    "prompt": "Activate /agency for agency-brain (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "markdown",
@@ -4640,7 +5040,9 @@
         "desc": "Build or sweep a markdown brain / kb repo."
       }
     ],
-    "prompt": "Activate /markdown for markdown-brain-ops (covers 1 subskills)"
+    "prompt": "Activate /markdown for markdown-brain-ops (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "obsidian",
@@ -4661,7 +5063,9 @@
         "desc": "Read, search, create, and edit notes in the Obsidian vaul"
       }
     ],
-    "prompt": "Activate /obsidian for obsidian (covers 1 subskills)"
+    "prompt": "Activate /obsidian for obsidian (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "finance",
@@ -4682,7 +5086,9 @@
         "desc": "Finance quotation invoicing tool for finance operations."
       }
     ],
-    "prompt": "Activate /finance for finance-quotation-invoicing (covers 1 subskills)"
+    "prompt": "Activate /finance for finance-quotation-invoicing (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "payment",
@@ -4709,7 +5115,9 @@
         "desc": "Payment gateway readiness tool for finance operations."
       }
     ],
-    "prompt": "Activate /payment for payment-gateway-ledger-integration (covers 2 subskills)"
+    "prompt": "Activate /payment for payment-gateway-ledger-integration (covers 2 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "microsoft",
@@ -4730,7 +5138,9 @@
         "desc": "Microsoft 365 tenant support tool for integration operations."
       }
     ],
-    "prompt": "Activate /microsoft for microsoft-365-tenant-support (covers 1 subskills)"
+    "prompt": "Activate /microsoft for microsoft-365-tenant-support (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "saw",
@@ -4751,7 +5161,9 @@
         "desc": "Saw cli oauth connect tool for integration operations."
       }
     ],
-    "prompt": "Activate /saw for saw-cli-oauth-connect (covers 1 subskills)"
+    "prompt": "Activate /saw for saw-cli-oauth-connect (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "uptimerobot",
@@ -4772,7 +5184,9 @@
         "desc": "Uptimerobot api tool for integration operations."
       }
     ],
-    "prompt": "Activate /uptimerobot for uptimerobot-api (covers 1 subskills)"
+    "prompt": "Activate /uptimerobot for uptimerobot-api (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "bluesky",
@@ -4793,7 +5207,9 @@
         "desc": "Post to Bluesky (bsky.social); 'bfly' is Bluesky shorthan"
       }
     ],
-    "prompt": "Activate /bluesky for bluesky-posting (covers 1 subskills)"
+    "prompt": "Activate /bluesky for bluesky-posting (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "xurl",
@@ -4814,7 +5230,9 @@
         "desc": "X/Twitter via xurl CLI: raw post search, posting, DM, med"
       }
     ],
-    "prompt": "Activate /xurl for xurl (covers 1 subskills)"
+    "prompt": "Activate /xurl for xurl (covers 1 subskills)",
+    "risk_tier": "reversible",
+    "approval_required": false
   },
   {
     "unified_trigger": "kpi",
@@ -4835,7 +5253,9 @@
         "desc": "Kpi business dashboard tool for analytics operations."
       }
     ],
-    "prompt": "Activate /kpi for kpi-business-dashboard (covers 1 subskills)"
+    "prompt": "Activate /kpi for kpi-business-dashboard (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "jupyter",
@@ -4856,7 +5276,9 @@
         "desc": "Jupyter live kernel tool for data-science operations."
       }
     ],
-    "prompt": "Activate /jupyter for jupyter-live-kernel (covers 1 subskills)"
+    "prompt": "Activate /jupyter for jupyter-live-kernel (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "openhab",
@@ -4877,7 +5299,9 @@
         "desc": "Openhab tool for smart-home operations."
       }
     ],
-    "prompt": "Activate /openhab for openhab (covers 1 subskills)"
+    "prompt": "Activate /openhab for openhab (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
   },
   {
     "unified_trigger": "blocked",
@@ -4898,6 +5322,1725 @@
         "desc": "Recover blocked/paywalled/WAF'd pages via fallbacks."
       }
     ],
-    "prompt": "Activate /blocked for blocked-page-recovery (covers 1 subskills)"
+    "prompt": "Activate /blocked for blocked-page-recovery (covers 1 subskills)",
+    "risk_tier": "read-only",
+    "approval_required": false
+  },
+  {
+    "unified_trigger": "k8s",
+    "title": "KUBERNETES SUITE",
+    "category": "DEVOPS",
+    "categories": [
+      "DEVOPS",
+      "INFRA"
+    ],
+    "aliases": [
+      "k8s",
+      "kubernetes",
+      "kubectl",
+      "helm",
+      "k3s",
+      "sandbox"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "k8s-ops",
+        "category": "DEVOPS",
+        "usecase": "Enterprise Kubernetes, Helm, k3s, and zero-trust agent-substrate operations via kubectl and helm.",
+        "desc": "Enterprise Kubernetes, Helm, k3s, and zero-trust agent-substrate operations via kubectl and helm."
+      }
+    ],
+    "prompt": "Activate /k8s for k8s-ops (covers 1 subskills)",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "agentic-sdlc-orchestrator",
+    "title": "AGENTIC SDLC ORCHESTRATOR",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "agentic-sdlc-orchestrator",
+      "agentic",
+      "sdlc",
+      "orchestrator"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "agentic-sdlc-orchestrator",
+        "category": "VAULT-TIER2",
+        "usecase": "Crash-proof 3-Line AI Software Factory (Feature, Incident, Bug) with Superpowers execution discipline (2-5m tasks, fresh subagent per task, TDD, spec/quality review), human gates, Strike-3 circuit breakers, and structure",
+        "desc": "Crash-proof 3-Line AI Software Factory (Feature, Incident, Bug) with Superpowers execution discipline (2-5m tasks, fresh subagent per task, TDD, spec/quality review), human gates, Strike-3 circuit breakers, and structure"
+      }
+    ],
+    "prompt": "Apply /agentic-sdlc-orchestrator: Crash-proof 3-Line AI Software Factory (Feature, Incident, Bug) with Superpowers execution discipline (2-5m tasks, fresh subagent per task, TDD, spec/quality review), human gates, Strike-3 circuit breakers, and structure",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "agy-unified-agent",
+    "title": "AGY UNIFIED AGENT",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "agy-unified-agent",
+      "agy",
+      "unified",
+      "agent"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "agy-unified-agent",
+        "category": "VAULT-TIER2",
+        "usecase": "Unified autonomous personal + cross-device agent merging AgySkydive (Windows/Linux/Android UIA+SoM+UFO) and AGY-Muse (flights, deals, voice-studio, email/WA/TG).",
+        "desc": "Unified autonomous personal + cross-device agent merging AgySkydive (Windows/Linux/Android UIA+SoM+UFO) and AGY-Muse (flights, deals, voice-studio, email/WA/TG)."
+      }
+    ],
+    "prompt": "Apply /agy-unified-agent: Unified autonomous personal + cross-device agent merging AgySkydive (Windows/Linux/Android UIA+SoM+UFO) and AGY-Muse (flights, deals, voice-studio, email/WA/TG).",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "aima-haramain-studio",
+    "title": "AIMA HARAMAIN STUDIO",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "aima-haramain-studio",
+      "aima",
+      "haramain",
+      "studio"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "aima-haramain-studio",
+        "category": "VAULT-TIER2",
+        "usecase": "Production skill for AIMA International Haramain hospitality videos (60s-180s in EN/UR/AR), HD posters, and weekly 5-page PDF brochures using verified Makkah hotel room/facility data, Flux HD, AI video motion, natural TT",
+        "desc": "Production skill for AIMA International Haramain hospitality videos (60s-180s in EN/UR/AR), HD posters, and weekly 5-page PDF brochures using verified Makkah hotel room/facility data, Flux HD, AI video motion, natural TT"
+      }
+    ],
+    "prompt": "Apply /aima-haramain-studio: Production skill for AIMA International Haramain hospitality videos (60s-180s in EN/UR/AR), HD posters, and weekly 5-page PDF brochures using verified Makkah hotel room/facility data, Flux HD, AI video motion, natural TT",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "algo-router",
+    "title": "ALGO ROUTER",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "algo-router",
+      "algo",
+      "router"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "algo-router",
+        "category": "VAULT-TIER2",
+        "usecase": "Enterprise algorithm-first task router. Auto-triggers before reaching for an LLM on data, forecasting, classification, clustering, anomaly detection, or optimization tasks—routing to the cheapest, most explainable algori",
+        "desc": "Enterprise algorithm-first task router. Auto-triggers before reaching for an LLM on data, forecasting, classification, clustering, anomaly detection, or optimization tasks—routing to the cheapest, most explainable algori"
+      }
+    ],
+    "prompt": "Apply /algo-router: Enterprise algorithm-first task router. Auto-triggers before reaching for an LLM on data, forecasting, classification, clustering, anomaly detection, or optimization tasks—routing to the cheapest, most explainable algori",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "az-ai-orchestrator",
+    "title": "AZ AI ORCHESTRATOR",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "az-ai-orchestrator",
+      "az",
+      "ai",
+      "orchestrator"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "az-ai-orchestrator",
+        "category": "VAULT-TIER2",
+        "usecase": "Designs production AI agent workflows, 5-stage SCALE roadmaps, 9-line Agent Cards, and branded AZ Consultants A4 executive playbooks via zero-daemon Headless Chromium. Use when automating a recurring business process, au",
+        "desc": "Designs production AI agent workflows, 5-stage SCALE roadmaps, 9-line Agent Cards, and branded AZ Consultants A4 executive playbooks via zero-daemon Headless Chromium. Use when automating a recurring business process, au"
+      }
+    ],
+    "prompt": "Apply /az-ai-orchestrator: Designs production AI agent workflows, 5-stage SCALE roadmaps, 9-line Agent Cards, and branded AZ Consultants A4 executive playbooks via zero-daemon Headless Chromium. Use when automating a recurring business process, au",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "blender-anything",
+    "title": "BLENDER ANYTHING",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "blender-anything",
+      "blender",
+      "anything"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "blender-anything",
+        "category": "VAULT-TIER2",
+        "usecase": "Rebuild a real scene in Blender from a phone video, at true scale, with the camera path, lighting and exposure matched to the footage. Works for rooms, shops, streets, facades, courtyards and single objects. Use this whe",
+        "desc": "Rebuild a real scene in Blender from a phone video, at true scale, with the camera path, lighting and exposure matched to the footage. Works for rooms, shops, streets, facades, courtyards and single objects. Use this whe"
+      }
+    ],
+    "prompt": "Apply /blender-anything: Rebuild a real scene in Blender from a phone video, at true scale, with the camera path, lighting and exposure matched to the footage. Works for rooms, shops, streets, facades, courtyards and single objects. Use this whe",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "brainstorm",
+    "title": "BRAINSTORM",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "brainstorm"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "brainstorm",
+        "category": "VAULT-TIER2",
+        "usecase": "Enterprise Swarm Brainstorming, QA, Reverse Engineering Analysis (REA), and Crawl Extraction Suite (CES). Triggers whenever the single word",
+        "desc": "Enterprise Swarm Brainstorming, QA, Reverse Engineering Analysis (REA), and Crawl Extraction Suite (CES). Triggers whenever the single word"
+      }
+    ],
+    "prompt": "Apply /brainstorm: Enterprise Swarm Brainstorming, QA, Reverse Engineering Analysis (REA), and Crawl Extraction Suite (CES). Triggers whenever the single word",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "bridge-anything",
+    "title": "BRIDGE ANYTHING",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "bridge-anything",
+      "bridge",
+      "anything"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "bridge-anything",
+        "category": "VAULT-TIER2",
+        "usecase": "Connect an app or agent to software that has no usable API by building a bridge (REST, MCP, CLI) next to it, using REA (Reverse Engineer Anything) to find where the data lives and how the software reads and writes it. Us",
+        "desc": "Connect an app or agent to software that has no usable API by building a bridge (REST, MCP, CLI) next to it, using REA (Reverse Engineer Anything) to find where the data lives and how the software reads and writes it. Us"
+      }
+    ],
+    "prompt": "Apply /bridge-anything: Connect an app or agent to software that has no usable API by building a bridge (REST, MCP, CLI) next to it, using REA (Reverse Engineer Anything) to find where the data lives and how the software reads and writes it. Us",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "bughunter-audit",
+    "title": "BUGHUNTER AUDIT",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "bughunter-audit",
+      "bughunter",
+      "audit"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "bughunter-audit",
+        "category": "VAULT-TIER2",
+        "usecase": "Use when auditing APIs, cloud IAM, CI/CD, or app security.",
+        "desc": "Use when auditing APIs, cloud IAM, CI/CD, or app security."
+      }
+    ],
+    "prompt": "Apply /bughunter-audit: Use when auditing APIs, cloud IAM, CI/CD, or app security.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "channel-hook-edit",
+    "title": "CHANNEL HOOK EDIT",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "channel-hook-edit",
+      "channel",
+      "hook",
+      "edit"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "channel-hook-edit",
+        "category": "VAULT-TIER2",
+        "usecase": "Edit a finished voiceover or raw clip into a video in my channel",
+        "desc": "Edit a finished voiceover or raw clip into a video in my channel"
+      }
+    ],
+    "prompt": "Apply /channel-hook-edit: Edit a finished voiceover or raw clip into a video in my channel",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "cinema-studio",
+    "title": "CINEMA STUDIO",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "cinema-studio",
+      "cinema",
+      "studio"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "cinema-studio",
+        "category": "VAULT-TIER2",
+        "usecase": "Single-command enterprise free-first AI Filmmaking & Blotato-Style Multi-Platform Publishing MCP + Rust Hot-Path CLI (cinema-core). Built from genuine Higgsfield workshop .skill DNA, higgsfield-ai/skills v0.14.0, @Higgsf",
+        "desc": "Single-command enterprise free-first AI Filmmaking & Blotato-Style Multi-Platform Publishing MCP + Rust Hot-Path CLI (cinema-core). Built from genuine Higgsfield workshop .skill DNA, higgsfield-ai/skills v0.14.0, @Higgsf"
+      }
+    ],
+    "prompt": "Apply /cinema-studio: Single-command enterprise free-first AI Filmmaking & Blotato-Style Multi-Platform Publishing MCP + Rust Hot-Path CLI (cinema-core). Built from genuine Higgsfield workshop .skill DNA, higgsfield-ai/skills v0.14.0, @Higgsf",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "cinetic-studio",
+    "title": "CINETIC STUDIO",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "cinetic-studio",
+      "cinetic",
+      "studio"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "cinetic-studio",
+        "category": "VAULT-TIER2",
+        "usecase": "Create, score and deliver original launch ads, product updates, feature films, visual articles, motion graphics, animated UI, kinetic typography and VFX. Start from a short brief with or without video references. Use for",
+        "desc": "Create, score and deliver original launch ads, product updates, feature films, visual articles, motion graphics, animated UI, kinetic typography and VFX. Start from a short brief with or without video references. Use for"
+      }
+    ],
+    "prompt": "Apply /cinetic-studio: Create, score and deliver original launch ads, product updates, feature films, visual articles, motion graphics, animated UI, kinetic typography and VFX. Start from a short brief with or without video references. Use for",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "cli-anything-hub",
+    "title": "CLI ANYTHING HUB",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "cli-anything-hub",
+      "cli",
+      "anything",
+      "hub"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "cli-anything-hub",
+        "category": "VAULT-TIER2",
+        "usecase": "Use when wrapping software as an agent-native CLI or hub.",
+        "desc": "Use when wrapping software as an agent-native CLI or hub."
+      }
+    ],
+    "prompt": "Apply /cli-anything-hub: Use when wrapping software as an agent-native CLI or hub.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "cube-admin",
+    "title": "CUBE ADMIN",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "cube-admin",
+      "cube",
+      "admin"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "cube-admin",
+        "category": "VAULT-TIER2",
+        "usecase": ">-",
+        "desc": ">-"
+      }
+    ],
+    "prompt": "Apply /cube-admin: >-",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "cube-build-content",
+    "title": "CUBE BUILD CONTENT",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "cube-build-content",
+      "cube",
+      "build",
+      "content"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "cube-build-content",
+        "category": "VAULT-TIER2",
+        "usecase": ">-",
+        "desc": ">-"
+      }
+    ],
+    "prompt": "Apply /cube-build-content: >-",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "cube-build-model",
+    "title": "CUBE BUILD MODEL",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "cube-build-model",
+      "cube",
+      "build",
+      "model"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "cube-build-model",
+        "category": "VAULT-TIER2",
+        "usecase": "Author and change a Cube semantic model — add or edit cubes, views, measures, dimensions, joins and pre-aggregations in YAML — on a dev-mode branch through the Cube MCP tools or the Cube CLI, then commit and build. Use w",
+        "desc": "Author and change a Cube semantic model — add or edit cubes, views, measures, dimensions, joins and pre-aggregations in YAML — on a dev-mode branch through the Cube MCP tools or the Cube CLI, then commit and build. Use w"
+      }
+    ],
+    "prompt": "Apply /cube-build-model: Author and change a Cube semantic model — add or edit cubes, views, measures, dimensions, joins and pre-aggregations in YAML — on a dev-mode branch through the Cube MCP tools or the Cube CLI, then commit and build. Use w",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "cube-configure-agent",
+    "title": "CUBE CONFIGURE AGENT",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "cube-configure-agent",
+      "cube",
+      "configure",
+      "agent"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "cube-configure-agent",
+        "category": "VAULT-TIER2",
+        "usecase": ">-",
+        "desc": ">-"
+      }
+    ],
+    "prompt": "Apply /cube-configure-agent: >-",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "cube-deploy",
+    "title": "CUBE DEPLOY",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "cube-deploy",
+      "cube",
+      "deploy"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "cube-deploy",
+        "category": "VAULT-TIER2",
+        "usecase": "Manage Cube deployments and their lifecycle — create deployments, deploy a project, check build status, manage environments and environment variables, connect a GitHub repo, and tail logs — using the Cube CLI. Use whenev",
+        "desc": "Manage Cube deployments and their lifecycle — create deployments, deploy a project, check build status, manage environments and environment variables, connect a GitHub repo, and tail logs — using the Cube CLI. Use whenev"
+      }
+    ],
+    "prompt": "Apply /cube-deploy: Manage Cube deployments and their lifecycle — create deployments, deploy a project, check build status, manage environments and environment variables, connect a GitHub repo, and tail logs — using the Cube CLI. Use whenev",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "cube-embed",
+    "title": "CUBE EMBED",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "cube-embed",
+      "cube",
+      "embed"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "cube-embed",
+        "category": "VAULT-TIER2",
+        "usecase": ">-",
+        "desc": ">-"
+      }
+    ],
+    "prompt": "Apply /cube-embed: >-",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "cube-explore-content",
+    "title": "CUBE EXPLORE CONTENT",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "cube-explore-content",
+      "cube",
+      "explore",
+      "content"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "cube-explore-content",
+        "category": "VAULT-TIER2",
+        "usecase": ">-",
+        "desc": ">-"
+      }
+    ],
+    "prompt": "Apply /cube-explore-content: >-",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "cube-explore-model",
+    "title": "CUBE EXPLORE MODEL",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "cube-explore-model",
+      "cube",
+      "explore",
+      "model"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "cube-explore-model",
+        "category": "VAULT-TIER2",
+        "usecase": "Search and inspect a Cube semantic model — cubes, views, measures, dimensions, joins, and the files they live in — through the Cube MCP tools or the Cube CLI. Use whenever someone wants to know what data is available in ",
+        "desc": "Search and inspect a Cube semantic model — cubes, views, measures, dimensions, joins, and the files they live in — through the Cube MCP tools or the Cube CLI. Use whenever someone wants to know what data is available in "
+      }
+    ],
+    "prompt": "Apply /cube-explore-model: Search and inspect a Cube semantic model — cubes, views, measures, dimensions, joins, and the files they live in — through the Cube MCP tools or the Cube CLI. Use whenever someone wants to know what data is available in ",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "cube-run-query",
+    "title": "CUBE RUN QUERY",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "cube-run-query",
+      "cube",
+      "run",
+      "query"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "cube-run-query",
+        "category": "VAULT-TIER2",
+        "usecase": "Run queries against a Cube deployment",
+        "desc": "Run queries against a Cube deployment"
+      }
+    ],
+    "prompt": "Apply /cube-run-query: Run queries against a Cube deployment",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "deja-search",
+    "title": "DEJA SEARCH",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "deja-search",
+      "deja",
+      "search"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "deja-search",
+        "category": "VAULT-TIER2",
+        "usecase": "deja-vu memory — search the user",
+        "desc": "deja-vu memory — search the user"
+      }
+    ],
+    "prompt": "Apply /deja-search: deja-vu memory — search the user",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "diagram-design",
+    "title": "DIAGRAM DESIGN",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "diagram-design",
+      "diagram",
+      "design"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "diagram-design",
+        "category": "VAULT-TIER2",
+        "usecase": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loo",
+        "desc": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loo"
+      }
+    ],
+    "prompt": "Apply /diagram-design: Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loo",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "diorama-enterprise-video",
+    "title": "DIORAMA ENTERPRISE VIDEO",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "diorama-enterprise-video",
+      "diorama",
+      "enterprise",
+      "video"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "diorama-enterprise-video",
+        "category": "VAULT-TIER2",
+        "usecase": "Enterprise high-pitch corporate & viral 2.5D/3D Stick-Diorama + WebGL Video-Gen skill. Unifies Antigravity Playbook Build 1 (12-skill stack), Build 2 (Neon/Hydrogen /swarm + @qa-critic), Meta Muse shot cards, local Voice",
+        "desc": "Enterprise high-pitch corporate & viral 2.5D/3D Stick-Diorama + WebGL Video-Gen skill. Unifies Antigravity Playbook Build 1 (12-skill stack), Build 2 (Neon/Hydrogen /swarm + @qa-critic), Meta Muse shot cards, local Voice"
+      }
+    ],
+    "prompt": "Apply /diorama-enterprise-video: Enterprise high-pitch corporate & viral 2.5D/3D Stick-Diorama + WebGL Video-Gen skill. Unifies Antigravity Playbook Build 1 (12-skill stack), Build 2 (Neon/Hydrogen /swarm + @qa-critic), Meta Muse shot cards, local Voice",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "enterprise-bridge-orchestrator",
+    "title": "ENTERPRISE BRIDGE ORCHESTRATOR",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "enterprise-bridge-orchestrator",
+      "enterprise",
+      "bridge",
+      "orchestrator"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "enterprise-bridge-orchestrator",
+        "category": "VAULT-TIER2",
+        "usecase": "Thin enterprise orchestrator chaining craft-anything (CA MCP), re-connector / reverse-engineer-anything (REA CLI), bridge-anything (REST/MCP/CLI bridge), and cli-anything-hub without merging or modifying upstream skills.",
+        "desc": "Thin enterprise orchestrator chaining craft-anything (CA MCP), re-connector / reverse-engineer-anything (REA CLI), bridge-anything (REST/MCP/CLI bridge), and cli-anything-hub without merging or modifying upstream skills."
+      }
+    ],
+    "prompt": "Apply /enterprise-bridge-orchestrator: Thin enterprise orchestrator chaining craft-anything (CA MCP), re-connector / reverse-engineer-anything (REA CLI), bridge-anything (REST/MCP/CLI bridge), and cli-anything-hub without merging or modifying upstream skills.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "excaliflow-diagrams",
+    "title": "EXCALIFLOW DIAGRAMS",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "excaliflow-diagrams",
+      "excaliflow",
+      "diagrams"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "excaliflow-diagrams",
+        "category": "VAULT-TIER2",
+        "usecase": ">-",
+        "desc": ">-"
+      }
+    ],
+    "prompt": "Apply /excaliflow-diagrams: >-",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "fast-anything",
+    "title": "FAST ANYTHING",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "fast-anything",
+      "fast",
+      "anything"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "fast-anything",
+        "category": "VAULT-TIER2",
+        "usecase": "Profile slow Python, Node/TypeScript, and 13 other language workloads and verify speedups in an isolated copy before applying. Uses the isolated Node 24 CLI wrapper at /home/ubuntu/ops/bin/fast-anything (no global Node 2",
+        "desc": "Profile slow Python, Node/TypeScript, and 13 other language workloads and verify speedups in an isolated copy before applying. Uses the isolated Node 24 CLI wrapper at /home/ubuntu/ops/bin/fast-anything (no global Node 2"
+      }
+    ],
+    "prompt": "Apply /fast-anything: Profile slow Python, Node/TypeScript, and 13 other language workloads and verify speedups in an isolated copy before applying. Uses the isolated Node 24 CLI wrapper at /home/ubuntu/ops/bin/fast-anything (no global Node 2",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "finance-ai-agents",
+    "title": "FINANCE AI AGENTS",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "finance-ai-agents",
+      "finance",
+      "ai",
+      "agents"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "finance-ai-agents",
+        "category": "VAULT-TIER2",
+        "usecase": "Reference and blueprint for building financial AI agents using PacktPublishing/Building-AI-Agents-for-Finance (MIT). Use when building, comparing, or evaluating AI agents for finance (first-principles tool loops, multi-f",
+        "desc": "Reference and blueprint for building financial AI agents using PacktPublishing/Building-AI-Agents-for-Finance (MIT). Use when building, comparing, or evaluating AI agents for finance (first-principles tool loops, multi-f"
+      }
+    ],
+    "prompt": "Apply /finance-ai-agents: Reference and blueprint for building financial AI agents using PacktPublishing/Building-AI-Agents-for-Finance (MIT). Use when building, comparing, or evaluating AI agents for finance (first-principles tool loops, multi-f",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "fli",
+    "title": "FLI",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "fli"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "fli",
+        "category": "VAULT-TIER2",
+        "usecase": "Direct reverse-engineered Google Flights search skill. Triggers whenever the user mentions",
+        "desc": "Direct reverse-engineered Google Flights search skill. Triggers whenever the user mentions"
+      }
+    ],
+    "prompt": "Apply /fli: Direct reverse-engineered Google Flights search skill. Triggers whenever the user mentions",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "gotenberg-doc-engine",
+    "title": "GOTENBERG DOC ENGINE",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "gotenberg-doc-engine",
+      "gotenberg",
+      "doc",
+      "engine"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "gotenberg-doc-engine",
+        "category": "VAULT-TIER2",
+        "usecase": ">-",
+        "desc": ">-"
+      }
+    ],
+    "prompt": "Apply /gotenberg-doc-engine: >-",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "gtm-sales-os",
+    "title": "GTM SALES OS",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "gtm-sales-os",
+      "gtm",
+      "sales",
+      "os"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "gtm-sales-os",
+        "category": "VAULT-TIER2",
+        "usecase": "Self-hosted, LinkedIn-ban-safe B2B GTM Pipeline OS (TOFU -> MOFU -> BOFU) integrated with enterprise_crm_mesh, monid, az-mail-send, and notion-doc-email-triage.",
+        "desc": "Self-hosted, LinkedIn-ban-safe B2B GTM Pipeline OS (TOFU -> MOFU -> BOFU) integrated with enterprise_crm_mesh, monid, az-mail-send, and notion-doc-email-triage."
+      }
+    ],
+    "prompt": "Apply /gtm-sales-os: Self-hosted, LinkedIn-ban-safe B2B GTM Pipeline OS (TOFU -> MOFU -> BOFU) integrated with enterprise_crm_mesh, monid, az-mail-send, and notion-doc-email-triage.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "hyperframes-cli",
+    "title": "HYPERFRAMES CLI",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "hyperframes-cli",
+      "hyperframes",
+      "cli"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "hyperframes-cli",
+        "category": "VAULT-TIER2",
+        "usecase": "The HyperFrames CLI by job - scaffold, check, look at frames, edit the timeline, preview, render locally or in the cloud, publish, project history - plus reading its JSON and recovering from build or render failures.",
+        "desc": "The HyperFrames CLI by job - scaffold, check, look at frames, edit the timeline, preview, render locally or in the cloud, publish, project history - plus reading its JSON and recovering from build or render failures."
+      }
+    ],
+    "prompt": "Apply /hyperframes-cli: The HyperFrames CLI by job - scaffold, check, look at frames, edit the timeline, preview, render locally or in the cloud, publish, project history - plus reading its JSON and recovering from build or render failures.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "hyperframes-registry",
+    "title": "HYPERFRAMES REGISTRY",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "hyperframes-registry",
+      "hyperframes",
+      "registry"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "hyperframes-registry",
+        "category": "VAULT-TIER2",
+        "usecase": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named v",
+        "desc": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named v"
+      }
+    ],
+    "prompt": "Apply /hyperframes-registry: About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named v",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "hyperframes-to-invideo",
+    "title": "HYPERFRAMES TO INVIDEO",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "hyperframes-to-invideo",
+      "hyperframes",
+      "to",
+      "invideo"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "hyperframes-to-invideo",
+        "category": "VAULT-TIER2",
+        "usecase": "Use when the person has a HyperFrames composition and wants it finished in invideo: render it to MP4, upload it, then cut it, caption it, add music and export.",
+        "desc": "Use when the person has a HyperFrames composition and wants it finished in invideo: render it to MP4, upload it, then cut it, caption it, add music and export."
+      }
+    ],
+    "prompt": "Apply /hyperframes-to-invideo: Use when the person has a HyperFrames composition and wants it finished in invideo: render it to MP4, upload it, then cut it, caption it, add music and export.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "improve-codebase-architecture",
+    "title": "IMPROVE CODEBASE ARCHITECTURE",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "improve-codebase-architecture",
+      "improve",
+      "codebase",
+      "architecture"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "improve-codebase-architecture",
+        "category": "VAULT-TIER2",
+        "usecase": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+        "desc": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick."
+      }
+    ],
+    "prompt": "Apply /improve-codebase-architecture: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "invideo",
+    "title": "INVIDEO",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "invideo"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "invideo",
+        "category": "VAULT-TIER2",
+        "usecase": "Use for any video job: make, edit, trim, stitch, caption or grade clips; ads, launches, product and personal videos, invitations, intros, explainers, films, shorts. Unlike an ffmpeg script, each edit lands on a timeline ",
+        "desc": "Use for any video job: make, edit, trim, stitch, caption or grade clips; ads, launches, product and personal videos, invitations, intros, explainers, films, shorts. Unlike an ffmpeg script, each edit lands on a timeline "
+      }
+    ],
+    "prompt": "Apply /invideo: Use for any video job: make, edit, trim, stitch, caption or grade clips; ads, launches, product and personal videos, invitations, intros, explainers, films, shorts. Unlike an ffmpeg script, each edit lands on a timeline ",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "invideo-generate",
+    "title": "INVIDEO GENERATE",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "invideo-generate",
+      "invideo",
+      "generate"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "invideo-generate",
+        "category": "VAULT-TIER2",
+        "usecase": "Generate images, video, voice-over, music, sound effects and 3D for an invideo video: picking and prompting a model, pricing, narration first, retries.",
+        "desc": "Generate images, video, voice-over, music, sound effects and 3D for an invideo video: picking and prompting a model, pricing, narration first, retries."
+      }
+    ],
+    "prompt": "Apply /invideo-generate: Generate images, video, voice-over, music, sound effects and 3D for an invideo video: picking and prompting a model, pricing, narration first, retries.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "invideo-media",
+    "title": "INVIDEO MEDIA",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "invideo-media",
+      "invideo",
+      "media"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "invideo-media",
+        "category": "VAULT-TIER2",
+        "usecase": "Get and check media for an invideo video: the person",
+        "desc": "Get and check media for an invideo video: the person"
+      }
+    ],
+    "prompt": "Apply /invideo-media: Get and check media for an invideo video: the person",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "invideo-pipeline",
+    "title": "INVIDEO PIPELINE",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "invideo-pipeline",
+      "invideo",
+      "pipeline"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "invideo-pipeline",
+        "category": "VAULT-TIER2",
+        "usecase": "Use for scale and automation: a CSV to many videos, `--json`, idempotency keys, CI with device sign-in, outreach at scale, course batches, bulk orders, and several agents sharing one project.",
+        "desc": "Use for scale and automation: a CSV to many videos, `--json`, idempotency keys, CI with device sign-in, outreach at scale, course batches, bulk orders, and several agents sharing one project."
+      }
+    ],
+    "prompt": "Apply /invideo-pipeline: Use for scale and automation: a CSV to many videos, `--json`, idempotency keys, CI with device sign-in, outreach at scale, course batches, bulk orders, and several agents sharing one project.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "invideo-timeline",
+    "title": "INVIDEO TIMELINE",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "invideo-timeline",
+      "invideo",
+      "timeline"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "invideo-timeline",
+        "category": "VAULT-TIER2",
+        "usecase": "Use for operations depth on an invideo timeline: frame math, tracks and layering, keyframes and motion, speed ramps, grades, LUTs, effects and custom shaders, audio buses, ducking and loudness.",
+        "desc": "Use for operations depth on an invideo timeline: frame math, tracks and layering, keyframes and motion, speed ramps, grades, LUTs, effects and custom shaders, audio buses, ducking and loudness."
+      }
+    ],
+    "prompt": "Apply /invideo-timeline: Use for operations depth on an invideo timeline: frame math, tracks and layering, keyframes and motion, speed ramps, grades, LUTs, effects and custom shaders, audio buses, ducking and loudness.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "last30days",
+    "title": "LAST30DAYS",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "last30days"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "last30days",
+        "category": "VAULT-TIER2",
+        "usecase": "Research the last 30 days; doctor diagnoses broken sources.",
+        "desc": "Research the last 30 days; doctor diagnoses broken sources."
+      }
+    ],
+    "prompt": "Apply /last30days: Research the last 30 days; doctor diagnoses broken sources.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "media-use",
+    "title": "MEDIA USE",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "media-use",
+      "media",
+      "use"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "media-use",
+        "category": "VAULT-TIER2",
+        "usecase": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix ",
+        "desc": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix "
+      }
+    ],
+    "prompt": "Apply /media-use: Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix ",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "mo-qa",
+    "title": "MO QA",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "mo-qa",
+      "mo",
+      "qa"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "mo-qa",
+        "category": "VAULT-TIER2",
+        "usecase": "Run Mo web and Android/iOS mobile QA with the qa CLI, plus full-desktop Mac sessions when available through CLI or composer. Covers saved environments, mobile builds, private targets, reports, replies, triage, and retest",
+        "desc": "Run Mo web and Android/iOS mobile QA with the qa CLI, plus full-desktop Mac sessions when available through CLI or composer. Covers saved environments, mobile builds, private targets, reports, replies, triage, and retest"
+      }
+    ],
+    "prompt": "Apply /mo-qa: Run Mo web and Android/iOS mobile QA with the qa CLI, plus full-desktop Mac sessions when available through CLI or composer. Covers saved environments, mobile builds, private targets, reports, replies, triage, and retest",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "muse-video-2-director",
+    "title": "MUSE VIDEO 2 DIRECTOR",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "muse-video-2-director",
+      "muse",
+      "video",
+      "director"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "muse-video-2-director",
+        "category": "VAULT-TIER2",
+        "usecase": "Writes cinematic, ready-to-paste prompts for Meta",
+        "desc": "Writes cinematic, ready-to-paste prompts for Meta"
+      }
+    ],
+    "prompt": "Apply /muse-video-2-director: Writes cinematic, ready-to-paste prompts for Meta",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "n8n-guardrails-auditor",
+    "title": "N8N GUARDRAILS AUDITOR",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "n8n-guardrails-auditor",
+      "n8n",
+      "guardrails",
+      "auditor"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "n8n-guardrails-auditor",
+        "category": "VAULT-TIER2",
+        "usecase": "Offline, deterministic n8n JSON workflow linter that checks exported workflows for missing error handling, hardcoded secrets/tokens, missing HTTP retry/timeout guardrails, and disabled/dangling nodes before deployment. Z",
+        "desc": "Offline, deterministic n8n JSON workflow linter that checks exported workflows for missing error handling, hardcoded secrets/tokens, missing HTTP retry/timeout guardrails, and disabled/dangling nodes before deployment. Z"
+      }
+    ],
+    "prompt": "Apply /n8n-guardrails-auditor: Offline, deterministic n8n JSON workflow linter that checks exported workflows for missing error handling, hardcoded secrets/tokens, missing HTTP retry/timeout guardrails, and disabled/dangling nodes before deployment. Z",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "notion-doc-email-triage",
+    "title": "NOTION DOC EMAIL TRIAGE",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "notion-doc-email-triage",
+      "notion",
+      "doc",
+      "email",
+      "triage"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "notion-doc-email-triage",
+        "category": "VAULT-TIER2",
+        "usecase": "Live Notion-Doc-driven email triage agent for connected Gmail accounts (gmail-zahran OAuth2 + azengineeringapp@gmail.com IMAP). Reads the triage prompt directly from Notion, classifies unread mail, drafts replies (never ",
+        "desc": "Live Notion-Doc-driven email triage agent for connected Gmail accounts (gmail-zahran OAuth2 + azengineeringapp@gmail.com IMAP). Reads the triage prompt directly from Notion, classifies unread mail, drafts replies (never "
+      }
+    ],
+    "prompt": "Apply /notion-doc-email-triage: Live Notion-Doc-driven email triage agent for connected Gmail accounts (gmail-zahran OAuth2 + azengineeringapp@gmail.com IMAP). Reads the triage prompt directly from Notion, classifies unread mail, drafts replies (never ",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "quantum-safe",
+    "title": "QUANTUM SAFE",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "quantum-safe",
+      "quantum",
+      "safe"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "quantum-safe",
+        "category": "VAULT-TIER2",
+        "usecase": "Migrates an existing codebase to post-quantum cryptography, or sets up a new project quantum-safe from the start, without breaking it. Inventories RSA/ECDSA/ECDH/X25519/Ed25519/DH/DSA use in code, dependencies, TLS/SSH c",
+        "desc": "Migrates an existing codebase to post-quantum cryptography, or sets up a new project quantum-safe from the start, without breaking it. Inventories RSA/ECDSA/ECDH/X25519/Ed25519/DH/DSA use in code, dependencies, TLS/SSH c"
+      }
+    ],
+    "prompt": "Apply /quantum-safe: Migrates an existing codebase to post-quantum cryptography, or sets up a new project quantum-safe from the start, without breaking it. Inventories RSA/ECDSA/ECDH/X25519/Ed25519/DH/DSA use in code, dependencies, TLS/SSH c",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "remotion-to-invideo",
+    "title": "REMOTION TO INVIDEO",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "remotion-to-invideo",
+      "remotion",
+      "to",
+      "invideo"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "remotion-to-invideo",
+        "category": "VAULT-TIER2",
+        "usecase": "Use when the person has a Remotion composition and wants it finished in invideo: render it to MP4, upload it, then cut it, caption it, add music and export.",
+        "desc": "Use when the person has a Remotion composition and wants it finished in invideo: render it to MP4, upload it, then cut it, caption it, add music and export."
+      }
+    ],
+    "prompt": "Apply /remotion-to-invideo: Use when the person has a Remotion composition and wants it finished in invideo: render it to MP4, upload it, then cut it, caption it, add music and export.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "rust-anything",
+    "title": "RUST ANYTHING",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "rust-anything",
+      "rust",
+      "anything"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "rust-anything",
+        "category": "VAULT-TIER2",
+        "usecase": "Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI or MCP tools, from one hot function up to a whole app rewritten as a pure Rust ap",
+        "desc": "Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI or MCP tools, from one hot function up to a whole app rewritten as a pure Rust ap"
+      }
+    ],
+    "prompt": "Apply /rust-anything: Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI or MCP tools, from one hot function up to a whole app rewritten as a pure Rust ap",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "scrollcraft-web",
+    "title": "SCROLLCRAFT WEB",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "scrollcraft-web",
+      "scrollcraft",
+      "web"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "scrollcraft-web",
+        "category": "VAULT-TIER2",
+        "usecase": "High-converting scroll-storytelling landing page and client demo microsite architecture blueprint. Complements unslop with narrative section pacing, proof placement, and conversion hierarchy. Zero-daemon skill.",
+        "desc": "High-converting scroll-storytelling landing page and client demo microsite architecture blueprint. Complements unslop with narrative section pacing, proof placement, and conversion hierarchy. Zero-daemon skill."
+      }
+    ],
+    "prompt": "Apply /scrollcraft-web: High-converting scroll-storytelling landing page and client demo microsite architecture blueprint. Complements unslop with narrative section pacing, proof placement, and conversion hierarchy. Zero-daemon skill.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "security-audit",
+    "title": "SECURITY AUDIT",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "security-audit",
+      "security",
+      "audit"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "security-audit",
+        "category": "VAULT-TIER2",
+        "usecase": "Use when auditing or hardening a VM",
+        "desc": "Use when auditing or hardening a VM"
+      }
+    ],
+    "prompt": "Apply /security-audit: Use when auditing or hardening a VM",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "to-spec",
+    "title": "TO SPEC",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "to-spec",
+      "to",
+      "spec"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "to-spec",
+        "category": "VAULT-TIER2",
+        "usecase": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you",
+        "desc": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you"
+      }
+    ],
+    "prompt": "Apply /to-spec: Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "to-tickets",
+    "title": "TO TICKETS",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "to-tickets",
+      "to",
+      "tickets"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "to-tickets",
+        "category": "VAULT-TIER2",
+        "usecase": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blockin",
+        "desc": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blockin"
+      }
+    ],
+    "prompt": "Apply /to-tickets: Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blockin",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "triage",
+    "title": "TRIAGE",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "triage"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "triage",
+        "category": "VAULT-TIER2",
+        "usecase": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+        "desc": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs."
+      }
+    ],
+    "prompt": "Apply /triage: Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "viral-remake-studio",
+    "title": "VIRAL REMAKE STUDIO",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "viral-remake-studio",
+      "viral",
+      "remake",
+      "studio"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "viral-remake-studio",
+        "category": "VAULT-TIER2",
+        "usecase": "Lightweight zero-daemon workflow for tearing down viral social videos and image carousels (TikTok, Instagram, YouTube, X, Threads, LinkedIn) into structured storyboards and HTML carousel specs, then routing production to",
+        "desc": "Lightweight zero-daemon workflow for tearing down viral social videos and image carousels (TikTok, Instagram, YouTube, X, Threads, LinkedIn) into structured storyboards and HTML carousel specs, then routing production to"
+      }
+    ],
+    "prompt": "Apply /viral-remake-studio: Lightweight zero-daemon workflow for tearing down viral social videos and image carousels (TikTok, Instagram, YouTube, X, Threads, LinkedIn) into structured storyboards and HTML carousel specs, then routing production to",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "voicebox-audio-engine",
+    "title": "VOICEBOX AUDIO ENGINE",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "voicebox-audio-engine",
+      "voicebox",
+      "audio",
+      "engine"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "voicebox-audio-engine",
+        "category": "VAULT-TIER2",
+        "usecase": "Integrates Jamie Pine",
+        "desc": "Integrates Jamie Pine"
+      }
+    ],
+    "prompt": "Apply /voicebox-audio-engine: Integrates Jamie Pine",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "whatsapp-channel-ops",
+    "title": "WHATSAPP CHANNEL OPS",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "whatsapp-channel-ops",
+      "whatsapp",
+      "channel",
+      "ops"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "whatsapp-channel-ops",
+        "category": "VAULT-TIER2",
+        "usecase": "Shopify webhook to WhatsApp alert and AI bot integration.",
+        "desc": "Shopify webhook to WhatsApp alert and AI bot integration."
+      }
+    ],
+    "prompt": "Apply /whatsapp-channel-ops: Shopify webhook to WhatsApp alert and AI bot integration.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "writing-for-agents",
+    "title": "WRITING FOR AGENTS",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "writing-for-agents",
+      "writing",
+      "for",
+      "agents"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "writing-for-agents",
+        "category": "VAULT-TIER2",
+        "usecase": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+        "desc": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md."
+      }
+    ],
+    "prompt": "Apply /writing-for-agents: Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "zoom-meeting-attend",
+    "title": "ZOOM MEETING ATTEND",
+    "category": "VAULT-TIER2",
+    "categories": [
+      "VAULT-TIER2"
+    ],
+    "aliases": [
+      "zoom-meeting-attend",
+      "zoom",
+      "meeting",
+      "attend"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "zoom-meeting-attend",
+        "category": "VAULT-TIER2",
+        "usecase": ">-",
+        "desc": ">-"
+      }
+    ],
+    "prompt": "Apply /zoom-meeting-attend: >-",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "agentpilot",
+    "title": "AGENTPILOT",
+    "category": "VAULT-RECOVERED",
+    "categories": [
+      "VAULT-RECOVERED"
+    ],
+    "aliases": [
+      "agentpilot"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "agentpilot",
+        "category": "VAULT-RECOVERED",
+        "usecase": "Autonomous iterative optimization engine using dual-model architecture (compact evaluator + frontier coder). Iteratively mutates code, scores results against objective benchmark scripts (speed, bundle size, craft score, ",
+        "desc": "Autonomous iterative optimization engine using dual-model architecture (compact evaluator + frontier coder). Iteratively mutates code, scores results against objective benchmark scripts (speed, bundle size, craft score, "
+      }
+    ],
+    "prompt": "Apply /agentpilot: Autonomous iterative optimization engine using dual-model architecture (compact evaluator + frontier coder). Iteratively mutates code, scores results against objective benchmark scripts (speed, bundle size, craft score, ",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "plannotator",
+    "title": "PLANNOTATOR",
+    "category": "VAULT-RECOVERED",
+    "categories": [
+      "VAULT-RECOVERED"
+    ],
+    "aliases": [
+      "plannotator"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "plannotator",
+        "category": "VAULT-RECOVERED",
+        "usecase": "Reference for using Plannotator (its `plannotator` tool when you have one, otherwise the CLI): plan review, code review, annotating files, URLs, folders, and running local apps, annotating the last assistant message, bro",
+        "desc": "Reference for using Plannotator (its `plannotator` tool when you have one, otherwise the CLI): plan review, code review, annotating files, URLs, folders, and running local apps, annotating the last assistant message, bro"
+      }
+    ],
+    "prompt": "Apply /plannotator: Reference for using Plannotator (its `plannotator` tool when you have one, otherwise the CLI): plan review, code review, annotating files, URLs, folders, and running local apps, annotating the last assistant message, bro",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "plannotator-annotate",
+    "title": "PLANNOTATOR ANNOTATE",
+    "category": "VAULT-RECOVERED",
+    "categories": [
+      "VAULT-RECOVERED"
+    ],
+    "aliases": [
+      "plannotator-annotate",
+      "plannotator",
+      "annotate"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "plannotator-annotate",
+        "category": "VAULT-RECOVERED",
+        "usecase": "Open Plannotator",
+        "desc": "Open Plannotator"
+      }
+    ],
+    "prompt": "Apply /plannotator-annotate: Open Plannotator",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "plannotator-inbox",
+    "title": "PLANNOTATOR INBOX",
+    "category": "VAULT-RECOVERED",
+    "categories": [
+      "VAULT-RECOVERED"
+    ],
+    "aliases": [
+      "plannotator-inbox",
+      "plannotator",
+      "inbox"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "plannotator-inbox",
+        "category": "VAULT-RECOVERED",
+        "usecase": "Open the Plannotator Inbox in the browser (starting it if needed), say its address, and learn how to use the Inbox for the rest of the session.",
+        "desc": "Open the Plannotator Inbox in the browser (starting it if needed), say its address, and learn how to use the Inbox for the rest of the session."
+      }
+    ],
+    "prompt": "Apply /plannotator-inbox: Open the Plannotator Inbox in the browser (starting it if needed), say its address, and learn how to use the Inbox for the rest of the session.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "plannotator-last",
+    "title": "PLANNOTATOR LAST",
+    "category": "VAULT-RECOVERED",
+    "categories": [
+      "VAULT-RECOVERED"
+    ],
+    "aliases": [
+      "plannotator-last",
+      "plannotator",
+      "last"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "plannotator-last",
+        "category": "VAULT-RECOVERED",
+        "usecase": "Open Plannotator on the latest rendered assistant message and use the returned annotations to revise that message or continue.",
+        "desc": "Open Plannotator on the latest rendered assistant message and use the returned annotations to revise that message or continue."
+      }
+    ],
+    "prompt": "Apply /plannotator-last: Open Plannotator on the latest rendered assistant message and use the returned annotations to revise that message or continue.",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "plannotator-review",
+    "title": "PLANNOTATOR REVIEW",
+    "category": "VAULT-RECOVERED",
+    "categories": [
+      "VAULT-RECOVERED"
+    ],
+    "aliases": [
+      "plannotator-review",
+      "plannotator",
+      "review"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "plannotator-review",
+        "category": "VAULT-RECOVERED",
+        "usecase": "Open Plannotator",
+        "desc": "Open Plannotator"
+      }
+    ],
+    "prompt": "Apply /plannotator-review: Open Plannotator",
+    "risk_tier": "destructive",
+    "approval_required": true
+  },
+  {
+    "unified_trigger": "unslop",
+    "title": "UNSLOP",
+    "category": "VAULT-RECOVERED",
+    "categories": [
+      "VAULT-RECOVERED"
+    ],
+    "aliases": [
+      "unslop"
+    ],
+    "subskill_count": 1,
+    "subskills": [
+      {
+        "name": "unslop",
+        "category": "VAULT-RECOVERED",
+        "usecase": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order,",
+        "desc": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order,"
+      }
+    ],
+    "prompt": "Apply /unslop: Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order,",
+    "risk_tier": "destructive",
+    "approval_required": true
   }
 ]

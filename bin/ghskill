@@ -2,37 +2,92 @@
 """
 ghskill: Enterprise 2-Tier Dynamic Skill Router & Execution Engine
 Provides sub-millisecond intent routing, automated skill discovery,
-and minimal-token injection into AI coding agent workflows.
+minimal-token injection, policy-as-code risk gating, telemetry,
+evaluation harness, lockfile sync, and GitHub fleet governance.
 """
 
 import sys
 import os
 import json
+import time
+import hashlib
 import argparse
 import re
+import subprocess
+from datetime import datetime, timezone
 from pathlib import Path
 
-REGISTRY_PATH = Path(__file__).resolve().parent.parent / "registry" / "unified_index.json"
-CANONICAL_PATH = Path(__file__).resolve().parent.parent / "registry" / "canonical_index.json"
-SKILLS_DIR = Path(__file__).resolve().parent.parent / "skills"
+BASE_DIR = Path(__file__).resolve().parent.parent
+REGISTRY_PATH = BASE_DIR / "registry" / "unified_index.json"
+CANONICAL_PATH = BASE_DIR / "registry" / "canonical_index.json"
+LOCK_PATH = BASE_DIR / "registry" / "skills.lock.json"
+SKILLS_DIR = BASE_DIR / "skills"
+TELEMETRY_PATH = Path.home() / ".local" / "share" / "ghskill" / "telemetry.jsonl"
 
-# Fallback paths if installed globally
 if not REGISTRY_PATH.exists():
-    REGISTRY_PATH = Path("/home/ubuntu/projects/infra-skills-mesh/registry/unified_index.json")
-    SKILLS_DIR = Path("/home/ubuntu/projects/infra-skills-mesh/skills")
+    BASE_DIR = Path("/home/ubuntu/projects/infra-skills-mesh")
+    REGISTRY_PATH = BASE_DIR / "registry" / "unified_index.json"
+    LOCK_PATH = BASE_DIR / "registry" / "skills.lock.json"
+    SKILLS_DIR = BASE_DIR / "skills"
+
+SYNONYMS = {
+    "k8s": ["kubernetes", "kubectl", "cluster", "helm"],
+    "kubernetes": ["k8s", "kubectl"],
+    "scraper": ["scraping", "crawl", "browser", "playwright", "headless"],
+    "scraping": ["scraper", "crawl", "extract"],
+    "github": ["gh", "repo", "pr", "pull", "git"],
+    "security": ["audit", "harden", "vulnerability", "iam", "attack"],
+    "n8n": ["workflow", "automation", "webhook"],
+    "video": ["render", "ffmpeg", "cinema", "hyperframes", "media"],
+    "voice": ["tts", "speech", "audio", "clone"],
+}
+
+GOLDEN_EVAL_QUERIES = [
+    ("audit attack surface and harden cloud VM", ["security", "audit", "devops"]),
+    ("github pull request workflow and code review", ["github", "pr"]),
+    ("headless browser scraping and extraction", ["scraper", "browser", "headless"]),
+    ("kubernetes deployment and pod debugging", ["k8s", "devops"]),
+    ("n8n workflow automation and guardrails", ["n8n", "automation"]),
+    ("docker container deploy and health check", ["docker", "devops"]),
+    ("generate video and voiceover media pipeline", ["video", "media", "voice"]),
+    ("infra dashboard monitoring and troubleshooting", ["infra", "dashboard", "devops"]),
+]
+
 
 def load_registry():
     if not REGISTRY_PATH.exists():
         print(f"Error: Registry file not found at {REGISTRY_PATH}", file=sys.stderr)
         sys.exit(1)
-    with open(REGISTRY_PATH, 'r', encoding='utf-8') as f:
+    with open(REGISTRY_PATH, "r", encoding="utf-8") as f:
         return json.load(f)
+
+
+def log_telemetry(command, query, matched_trigger, score, latency_ms):
+    try:
+        TELEMETRY_PATH.parent.mkdir(parents=True, exist_ok=True)
+        rec = {
+            "ts": datetime.now(timezone.utc).isoformat(),
+            "cmd": command,
+            "query": query[:200],
+            "trigger": matched_trigger,
+            "score": score,
+            "latency_ms": round(latency_ms, 2),
+        }
+        with open(TELEMETRY_PATH, "a", encoding="utf-8") as f:
+            f.write(json.dumps(rec) + "\n")
+    except Exception:
+        pass
+
 
 def score_task(query, hubs):
     q = query.lower().strip()
-    words = re.findall(r'\b\w+\b', q)
-    scored = []
+    raw_words = re.findall(r"\b\w+\b", q)
+    expanded = set(raw_words)
+    for w in raw_words:
+        for syn in SYNONYMS.get(w, []):
+            expanded.add(syn)
 
+    scored = []
     for hub in hubs:
         score = 0
         ut = hub["unified_trigger"].lower()
@@ -40,33 +95,31 @@ def score_task(query, hubs):
         cat = hub["category"].lower()
         sub_texts = " ".join([f"{s['name']} {s['usecase']}" for s in hub["subskills"]]).lower()
 
-        # Acronym boosters
-        if "egm" in words and any(k in sub_texts for k in ["audit", "review", "qa", "codebase", "inspection"]):
+        if "egm" in raw_words and any(k in sub_texts for k in ["audit", "review", "qa", "codebase", "inspection"]):
             score += 40
-        if "rea" in words and any(k in sub_texts for k in ["reverse", "eval", "audit"]):
+        if "rea" in raw_words and any(k in sub_texts for k in ["reverse", "eval", "audit"]):
             score += 40
-        if "qa" in words and any(k in sub_texts for k in ["qa", "test", "audit", "verify"]):
+        if "qa" in raw_words and any(k in sub_texts for k in ["qa", "test", "audit", "verify"]):
             score += 40
-        if "scraping" in words and "scraper" in ut:
+        if "scraping" in raw_words and "scraper" in ut:
             score += 40
 
-        # Exact trigger match
-        if ut in words:
+        if ut in expanded:
             score += 35
         for a in aliases:
-            if a in words:
+            if a in expanded:
                 score += 25
 
-        # Term frequency scoring
-        for w in words:
+        for w in expanded:
             if len(w) < 3:
                 continue
+            weight = 1.0 if w in raw_words else 0.5
             if w in ut:
-                score += 15
+                score += int(15 * weight)
             if w in cat:
-                score += 8
+                score += int(8 * weight)
             if w in sub_texts:
-                score += 6
+                score += int(6 * weight)
 
         if score > 0:
             scored.append((hub, score))
@@ -74,99 +127,271 @@ def score_task(query, hubs):
     scored.sort(key=lambda x: x[1], reverse=True)
     return scored
 
+
 def cmd_route(args):
+    t0 = time.perf_counter()
     hubs = load_registry()
     matches = score_task(args.query, hubs)
-    
+    dt_ms = (time.perf_counter() - t0) * 1000.0
+
     if not matches:
+        log_telemetry("route", args.query, None, 0, dt_ms)
         print(f"⚠️  No high-confidence skill match for: '{args.query}'")
         print("💡 Suggestion: Try querying a domain category (e.g., 'devops', 'scraping', 'audit', 'media').")
         return
 
     top = matches[:args.limit]
-    print(f"\n⚡ [GHSKILL ROUTER] Recommended Skills for Task: \"{args.query}\"\n" + "═"*70)
+    log_telemetry("route", args.query, top[0][0]["unified_trigger"], top[0][1], dt_ms)
+    print(f"\n⚡ [GHSKILL ROUTER] Recommended Skills for Task: \"{args.query}\" ({dt_ms:.1f}ms)\n" + "═" * 70)
 
     for i, (hub, score) in enumerate(top, 1):
-        print(f"\n{i}. Unified Suite: /{hub['unified_trigger']}  (Category: {hub['category']} | Confidence: {score})")
+        tier = hub.get("risk_tier", "read-only").upper()
+        gate = " | 🔒 HUMAN APPROVAL REQUIRED" if hub.get("approval_required") else ""
+        print(f"\n{i}. Unified Suite: /{hub['unified_trigger']}  (Category: {hub['category']} | Confidence: {score} | Risk: {tier}{gate})")
         print(f"   Prompt Action : {hub['prompt']}")
         print(f"   Subskills Included ({hub['subskill_count']}):")
-        for sub in hub['subskills'][:3]:
+        for sub in hub["subskills"][:3]:
             print(f"     • {sub['name']} — {sub['usecase']}")
-        if hub['subskill_count'] > 3:
+        if hub["subskill_count"] > 3:
             print(f"     ... and {hub['subskill_count'] - 3} more subskills")
 
-    print("\n" + "═"*70)
+    print("\n" + "═" * 70)
     print(f"👉 Fast Trigger Token: /{top[0][0]['unified_trigger']}")
 
+
 def cmd_inject(args):
+    t0 = time.perf_counter()
     hubs = load_registry()
     matches = score_task(args.query, hubs)
+    dt_ms = (time.perf_counter() - t0) * 1000.0
     if not matches:
+        log_telemetry("inject", args.query, None, 0, dt_ms)
         print(f"<!-- No skill matched for: {args.query} -->")
         return
 
     top_hub = matches[0][0]
-    sub_name = top_hub['subskills'][0]['name']
+    sub_name = top_hub["subskills"][0]["name"]
+    log_telemetry("inject", args.query, top_hub["unified_trigger"], matches[0][1], dt_ms)
 
-    # Locate actual SKILL.md
     found_spec = None
-    for root, dirs, files in os.walk(SKILLS_DIR):
+    for root, dirs, files in os.walk(SKILLS_DIR, followlinks=True):
         if os.path.basename(root) == sub_name and "SKILL.md" in files:
             with open(os.path.join(root, "SKILL.md"), "r", encoding="utf-8", errors="ignore") as f:
                 found_spec = f.read()
             break
 
+    tier = top_hub.get("risk_tier", "read-only")
+    approval = top_hub.get("approval_required", False)
+    header = f"<!-- GHSKILL INJECTED: {sub_name} (Unified: /{top_hub['unified_trigger']} | risk={tier} | approval_required={approval}) -->"
     if found_spec:
-        print(f"<!-- GHSKILL INJECTED: {sub_name} (Unified: /{top_hub['unified_trigger']}) -->")
+        print(header)
         print(found_spec)
     else:
+        print(header)
         print(f"# {sub_name}\n\n{top_hub['subskills'][0]['usecase']}\n\nTrigger: /{top_hub['unified_trigger']}")
+
+
+def cmd_policy(args):
+    hubs = load_registry()
+    matches = score_task(args.query, hubs)
+    if not matches:
+        print(json.dumps({"query": args.query, "matched": False, "risk_tier": "unknown", "approval_required": True}, indent=2))
+        return
+    hub, score = matches[0]
+    out = {
+        "query": args.query,
+        "matched": True,
+        "unified_trigger": f"/{hub['unified_trigger']}",
+        "category": hub["category"],
+        "confidence": score,
+        "risk_tier": hub.get("risk_tier", "read-only"),
+        "approval_required": bool(hub.get("approval_required", False)),
+        "gate_channel": "invertio-hub / @AzGem_Bot" if hub.get("approval_required") else "auto-allow",
+    }
+    print(json.dumps(out, indent=2))
+
 
 def cmd_list(args):
     hubs = load_registry()
-    total_subskills = sum(h['subskill_count'] for h in hubs)
-    print(f"\n⚡ [GHSKILL REGISTRY] 205 Unified Trigger Hubs ({total_subskills} Total Skills)\n" + "═"*70)
-    
-    cat_filter = args.category.upper() if args.category else None
+    total_subskills = sum(h["subskill_count"] for h in hubs)
+    print(f"\n⚡ [GHSKILL REGISTRY] {len(hubs)} Unified Trigger Hubs ({total_subskills} Total Skills)\n" + "═" * 70)
 
+    cat_filter = args.category.upper() if args.category else None
     for h in hubs:
-        if cat_filter and cat_filter not in [c.upper() for c in h.get('categories', [h['category']])]:
+        if cat_filter and cat_filter not in [c.upper() for c in h.get("categories", [h["category"]])]:
             continue
-        print(f"• /{h['unified_trigger']:<20} [{h['subskill_count']} subskills]  [{h['category']}]")
+        tier = h.get("risk_tier", "read-only")
+        print(f"• /{h['unified_trigger']:<22} [{h['subskill_count']:>2} subskills]  [{h['category']:<20}]  [{tier}]")
+
+
+def cmd_eval(args):
+    hubs = load_registry()
+    errors = []
+    warnings = []
+
+    disk_skills = {}
+    for root, dirs, files in os.walk(SKILLS_DIR, followlinks=True):
+        if "SKILL.md" in files:
+            p = Path(root) / "SKILL.md"
+            disk_skills[os.path.basename(root)] = p
+
+    indexed_names = set()
+    for i, h in enumerate(hubs):
+        for req in ("unified_trigger", "category", "subskills", "risk_tier"):
+            if req not in h:
+                errors.append(f"Hub #{i} missing required field '{req}'")
+        for s in h.get("subskills", []):
+            name = s["name"]
+            indexed_names.add(name)
+            if name not in disk_skills:
+                errors.append(f"Indexed skill missing on disk: {name}")
+            else:
+                sz = disk_skills[name].stat().st_size
+                if sz == 0:
+                    errors.append(f"Empty SKILL.md: {name}")
+                elif sz > 45000:
+                    warnings.append(f"Large SKILL.md ({sz} B > 45KB): {name}")
+
+    unindexed = sorted(set(disk_skills.keys()) - indexed_names)
+    for u in unindexed:
+        errors.append(f"Unindexed skill on disk: {u}")
+
+    # Golden routing benchmark
+    hits = 0
+    latencies = []
+    for q, expected_tokens in GOLDEN_EVAL_QUERIES:
+        t0 = time.perf_counter()
+        matches = score_task(q, hubs)[:3]
+        latencies.append((time.perf_counter() - t0) * 1000.0)
+        blob = " ".join(
+            f"{m[0]['unified_trigger']} {m[0]['category']} " + " ".join(s["name"] for s in m[0]["subskills"])
+            for m in matches
+        ).lower()
+        if any(tok in blob for tok in expected_tokens):
+            hits += 1
+        else:
+            errors.append(f"Golden routing miss for '{q}' (expected one of {expected_tokens})")
+
+    acc = (hits / len(GOLDEN_EVAL_QUERIES)) * 100.0
+    avg_ms = sum(latencies) / len(latencies)
+    report = {
+        "hubs": len(hubs),
+        "indexed_skills": len(indexed_names),
+        "disk_skills": len(disk_skills),
+        "golden_accuracy_pct": round(acc, 1),
+        "avg_route_latency_ms": round(avg_ms, 2),
+        "errors": len(errors),
+        "warnings": len(warnings),
+        "status": "PASS" if not errors and acc >= 90.0 else "FAIL",
+    }
+    print(json.dumps(report, indent=2))
+    if errors:
+        print("\nErrors:", file=sys.stderr)
+        for e in errors[:20]:
+            print(f"  - {e}", file=sys.stderr)
+    if args.strict and report["status"] != "PASS":
+        sys.exit(1)
+
+
+def cmd_lock(args):
+    hubs = load_registry()
+    entries = {}
+    for root, dirs, files in os.walk(SKILLS_DIR, followlinks=True):
+        if "SKILL.md" in files:
+            p = Path(root) / "SKILL.md"
+            rel = str(p.relative_to(BASE_DIR))
+            sha = hashlib.sha256(p.read_bytes()).hexdigest()
+            entries[rel] = sha
+    reg_sha = hashlib.sha256(REGISTRY_PATH.read_bytes()).hexdigest()
+    lock = {
+        "schema_version": "1.0.0",
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "hub_count": len(hubs),
+        "skill_count": len(entries),
+        "registry_sha256": reg_sha,
+        "skills": dict(sorted(entries.items())),
+    }
+    LOCK_PATH.write_text(json.dumps(lock, indent=2) + "\n", encoding="utf-8")
+    print(f"Lockfile written: {LOCK_PATH} ({len(entries)} skills, registry_sha256={reg_sha[:12]})")
+
+
+def cmd_telemetry(args):
+    if not TELEMETRY_PATH.exists():
+        print("No telemetry recorded yet.")
+        return
+    lines = TELEMETRY_PATH.read_text(encoding="utf-8").splitlines()
+    recs = [json.loads(l) for l in lines if l.strip()]
+    misses = [r for r in recs if not r.get("trigger")]
+    avg_ms = sum(r.get("latency_ms", 0) for r in recs) / max(1, len(recs))
+    print(json.dumps({
+        "total_calls": len(recs),
+        "misses": len(misses),
+        "hit_rate_pct": round((1 - len(misses) / max(1, len(recs))) * 100, 1),
+        "avg_latency_ms": round(avg_ms, 2),
+        "log_path": str(TELEMETRY_PATH),
+    }, indent=2))
+
+
+def cmd_fleet_audit(args):
+    script = BASE_DIR / "bin" / "fleet_audit.py"
+    if not script.exists():
+        print(f"Error: {script} not found.", file=sys.stderr)
+        sys.exit(1)
+    cmd = [sys.executable, str(script)]
+    if args.notify:
+        cmd.append("--notify")
+    if args.dry_run:
+        cmd.append("--dry-run")
+    sys.exit(subprocess.call(cmd))
+
 
 def main():
     parser = argparse.ArgumentParser(description="Enterprise Dynamic Skill Router & Injection Gateway")
     subparsers = parser.add_subparsers(dest="command", help="Command to execute")
 
-    # Route command
     p_route = subparsers.add_parser("route", help="Analyze task and output recommended skill triggers")
-    p_route.add_argument("query", type=str, help="Natural language description of the task")
-    p_route.add_argument("--limit", type=int, default=2, help="Number of skill matches to return")
+    p_route.add_argument("query", type=str)
+    p_route.add_argument("--limit", type=int, default=2)
 
-    # Inject command
-    p_inject = subparsers.add_parser("inject", help="Output minimal targeted SKILL.md body for agent context injection")
-    p_inject.add_argument("query", type=str, help="Task to inject skills for")
+    p_inject = subparsers.add_parser("inject", help="Output minimal targeted SKILL.md body")
+    p_inject.add_argument("query", type=str)
 
-    # List command
+    p_policy = subparsers.add_parser("policy", help="Inspect risk tier and approval requirement for a task")
+    p_policy.add_argument("query", type=str)
+
     p_list = subparsers.add_parser("list", help="List all unified skill suites")
-    p_list.add_argument("--category", type=str, default=None, help="Optional category filter")
+    p_list.add_argument("--category", type=str, default=None)
+
+    p_eval = subparsers.add_parser("eval", help="Validate registry, disk sync, and golden routing accuracy")
+    p_eval.add_argument("--strict", action="store_true", help="Exit non-zero on any failure")
+
+    subparsers.add_parser("lock", help="Generate deterministic skills.lock.json for multi-host sync")
+    subparsers.add_parser("telemetry", help="Show routing hit-rate and latency telemetry")
+
+    p_fleet = subparsers.add_parser("fleet-audit", help="Run 155+ GitHub repo fleet governance audit")
+    p_fleet.add_argument("--notify", action="store_true", help="Send digest to n8n/Notion/@AzGem_Bot if configured")
+    p_fleet.add_argument("--dry-run", action="store_true", help="Print payload without sending external notifications")
 
     args = parser.parse_args()
-
-    if args.command == "route":
+    dispatch = {
+        "route": cmd_route,
+        "inject": cmd_inject,
+        "policy": cmd_policy,
+        "list": cmd_list,
+        "eval": cmd_eval,
+        "lock": cmd_lock,
+        "telemetry": cmd_telemetry,
+        "fleet-audit": cmd_fleet_audit,
+    }
+    if args.command in dispatch:
+        dispatch[args.command](args)
+    elif len(sys.argv) > 1 and not sys.argv[1].startswith("-"):
+        args.query = " ".join(sys.argv[1:])
+        args.limit = 2
         cmd_route(args)
-    elif args.command == "inject":
-        cmd_inject(args)
-    elif args.command == "list":
-        cmd_list(args)
     else:
-        # Default behavior: if string passed directly
-        if len(sys.argv) > 1 and not sys.argv[1].startswith("-"):
-            args.query = " ".join(sys.argv[1:])
-            args.limit = 2
-            cmd_route(args)
-        else:
-            parser.print_help()
+        parser.print_help()
+
 
 if __name__ == "__main__":
     main()
